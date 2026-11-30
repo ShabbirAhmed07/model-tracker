@@ -1,78 +1,148 @@
 {
-  "generatedAt": "2026-11-30T00:15:18.529Z",
+  "generatedAt": "2026-11-30T08:33:43.637Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-11-30T00:15:16.904Z",
-      "lastSuccess": "2026-11-30T00:15:16.904Z",
+      "lastAttempt": "2026-11-30T08:33:42.341Z",
+      "lastSuccess": "2026-11-30T08:33:42.341Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-11-30T00:15:17.348Z",
-      "lastSuccess": "2026-11-30T00:15:17.348Z",
+      "lastAttempt": "2026-11-30T08:33:42.702Z",
+      "lastSuccess": "2026-11-30T08:33:42.702Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-11-30T00:15:17.464Z",
-      "lastSuccess": "2026-11-30T00:15:17.464Z",
+      "lastAttempt": "2026-11-30T08:33:42.863Z",
+      "lastSuccess": "2026-11-30T08:33:42.863Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-11-30T00:15:17.555Z",
-      "lastSuccess": "2026-11-30T00:15:17.555Z",
+      "lastAttempt": "2026-11-30T08:33:42.932Z",
+      "lastSuccess": "2026-11-30T08:33:42.932Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-11-30T00:15:17.641Z",
-      "lastSuccess": "2026-11-30T00:15:17.641Z",
+      "lastAttempt": "2026-11-30T08:33:42.995Z",
+      "lastSuccess": "2026-11-30T08:33:42.995Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-11-30T00:15:17.729Z",
-      "lastSuccess": "2026-11-30T00:15:17.729Z",
+      "lastAttempt": "2026-11-30T08:33:43.057Z",
+      "lastSuccess": "2026-11-30T08:33:43.057Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-11-30T00:15:17.818Z",
-      "lastSuccess": "2026-11-30T00:15:17.818Z",
+      "lastAttempt": "2026-11-30T08:33:43.124Z",
+      "lastSuccess": "2026-11-30T08:33:43.124Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-11-30T00:15:17.908Z",
-      "lastSuccess": "2026-11-30T00:15:17.908Z",
+      "lastAttempt": "2026-11-30T08:33:43.190Z",
+      "lastSuccess": "2026-11-30T08:33:43.190Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-11-30T00:15:18.003Z",
-      "lastSuccess": "2026-11-30T00:15:18.003Z",
+      "lastAttempt": "2026-11-30T08:33:43.260Z",
+      "lastSuccess": "2026-11-30T08:33:43.260Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-11-30T00:15:18.085Z",
-      "lastSuccess": "2026-11-30T00:15:18.085Z",
+      "lastAttempt": "2026-11-30T08:33:43.318Z",
+      "lastSuccess": "2026-11-30T08:33:43.318Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-11-30T00:15:18.175Z",
-      "lastSuccess": "2026-11-30T00:15:18.175Z",
+      "lastAttempt": "2026-11-30T08:33:43.382Z",
+      "lastSuccess": "2026-11-30T08:33:43.382Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-11-30T00:15:18.253Z",
-      "lastSuccess": "2026-11-30T00:15:18.253Z",
+      "lastAttempt": "2026-11-30T08:33:43.439Z",
+      "lastSuccess": "2026-11-30T08:33:43.439Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-11-30T00:15:18.333Z",
-      "lastSuccess": "2026-11-30T00:15:18.333Z",
+      "lastAttempt": "2026-11-30T08:33:43.493Z",
+      "lastSuccess": "2026-11-30T08:33:43.493Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-11-30T00:15:18.440Z",
-      "lastSuccess": "2026-11-30T00:15:18.440Z",
+      "lastAttempt": "2026-11-30T08:33:43.569Z",
+      "lastSuccess": "2026-11-30T08:33:43.569Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "huggingface/moondream/moondream3.1-9B-A2B",
+      "name": "Moondream 3.1",
+      "modelId": "moondream/moondream3.1-9B-A2B",
+      "provider": "Hugging Face",
+      "url": "https://models.dev/?search=moondream%2Fmoondream3.1-9B-A2B",
+      "publishedAt": "2026-07-07",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-11-30T08:33:42.341Z",
+      "kind": "new",
+      "eventId": "models.dev:huggingface/moondream/moondream3.1-9B-A2B:cbca2080bd7e6a3cb6dd9caef673cd0a5d15aca6d956217a8a1c3e589e9e4647"
+    },
+    {
+      "id": "kenari/gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "modelId": "gemini-4-neon",
+      "provider": "Kenari",
+      "url": "https://models.dev/?search=gemini-4-neon",
+      "publishedAt": "2026-11-18",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-11-30T08:33:42.341Z",
+      "kind": "new",
+      "eventId": "models.dev:kenari/gemini-4-neon:3fb8dbbfeac8040cb250fbbd0b0cc83155d7a6e101240fe12c950577af69440e"
+    },
+    {
+      "id": "kenari/gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "modelId": "gemini-4-argon",
+      "provider": "Kenari",
+      "url": "https://models.dev/?search=gemini-4-argon",
+      "publishedAt": "2026-10-13",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-11-30T08:33:42.341Z",
+      "kind": "new",
+      "eventId": "models.dev:kenari/gemini-4-argon:1bb65e036eb053bf492f87b128e27557670f963fc4d9d1eb3f98d0f5fcbf72e8"
+    },
+    {
+      "id": "kenari/gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "modelId": "gemini-4-carbon",
+      "provider": "Kenari",
+      "url": "https://models.dev/?search=gemini-4-carbon",
+      "publishedAt": "2026-11-10",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-11-30T08:33:42.341Z",
+      "kind": "new",
+      "eventId": "models.dev:kenari/gemini-4-carbon:01b49627afd168db48b1ea1135accf6ff7cf79206799da8cd3c62c351e4e5dc7"
+    },
+    {
+      "id": "kenari/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "modelId": "gemini-4-hydrogen",
+      "provider": "Kenari",
+      "url": "https://models.dev/?search=gemini-4-hydrogen",
+      "publishedAt": "2026-11-12",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-11-30T08:33:42.341Z",
+      "kind": "new",
+      "eventId": "models.dev:kenari/gemini-4-hydrogen:db35124eb14313da931dbcacf9602c897649c029b95820adf1995a12b58feed3"
+    },
     {
       "id": "nano-gpt/moondream/moondream3.1-9b-a2b",
       "name": "Moondream 3.1 9B A2B",
@@ -14002,76 +14072,6 @@
       "observedAt": "2026-11-24T10:06:52.891Z",
       "kind": "listing",
       "eventId": "huggingface:moonshotai:moonshotai/Kimi-K2.6:a55af678e3a908826cdfe9546dd995e3bf7475fbb2b5f657e06a13677d8ed088"
-    },
-    {
-      "id": "moonshotai/Kimi-K2.5",
-      "name": "Kimi-K2.5",
-      "modelId": "moonshotai/Kimi-K2.5",
-      "provider": "moonshotai",
-      "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
-      "publishedAt": "2026-01-01T06:06:03.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:moonshotai",
-      "observedAt": "2026-11-24T10:06:52.891Z",
-      "kind": "listing",
-      "eventId": "huggingface:moonshotai:moonshotai/Kimi-K2.5:5e30029b092b2e782fe9ccaba8182581bcf49df8d445df5ac8e75dd3f2dc210f"
-    },
-    {
-      "id": "moonshotai/Kimi-K2-Thinking",
-      "name": "Kimi-K2-Thinking",
-      "modelId": "moonshotai/Kimi-K2-Thinking",
-      "provider": "moonshotai",
-      "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
-      "publishedAt": "2025-11-04T08:25:31.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:moonshotai",
-      "observedAt": "2026-11-24T10:06:52.891Z",
-      "kind": "listing",
-      "eventId": "huggingface:moonshotai:moonshotai/Kimi-K2-Thinking:341735669f94a4ea5647b58f8246b63aee4ec3cbe82431834892828e1f947b71"
-    },
-    {
-      "id": "moonshotai/Kimi-Linear-48B-A3B-Base",
-      "name": "Kimi-Linear-48B-A3B-Base",
-      "modelId": "moonshotai/Kimi-Linear-48B-A3B-Base",
-      "provider": "moonshotai",
-      "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Base",
-      "publishedAt": "2025-10-30T12:39:14.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:moonshotai",
-      "observedAt": "2026-11-24T10:06:52.891Z",
-      "kind": "listing",
-      "eventId": "huggingface:moonshotai:moonshotai/Kimi-Linear-48B-A3B-Base:754355bc3dd2bf279e87639a445aab1e4b58bf6ec02f4f48cbd32d8ee9e3ca7f"
-    },
-    {
-      "id": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
-      "name": "Kimi-Linear-48B-A3B-Instruct",
-      "modelId": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
-      "provider": "moonshotai",
-      "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct",
-      "publishedAt": "2025-10-30T12:37:31.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:moonshotai",
-      "observedAt": "2026-11-24T10:06:52.891Z",
-      "kind": "listing",
-      "eventId": "huggingface:moonshotai:moonshotai/Kimi-Linear-48B-A3B-Instruct:b726a1c375a1867e09f958bc81d5d116cbe8d3bf678a920fdfe99eaaf13c3d6d"
-    },
-    {
-      "id": "moonshotai/Kimi-K2-Instruct-0905",
-      "name": "Kimi-K2-Instruct-0905",
-      "modelId": "moonshotai/Kimi-K2-Instruct-0905",
-      "provider": "moonshotai",
-      "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905",
-      "publishedAt": "2025-09-03T03:34:36.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:moonshotai",
-      "observedAt": "2026-11-24T10:06:52.891Z",
-      "kind": "listing",
-      "eventId": "huggingface:moonshotai:moonshotai/Kimi-K2-Instruct-0905:737bf6cd89480042cbf87a054e87bec816c0bb1eefcde3c4c3a315db8c770646"
     }
   ]
 }
