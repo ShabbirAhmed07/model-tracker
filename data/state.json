@@ -1090,8 +1090,8 @@
         "openrouter/~moonshotai/kimi-latest": "23fb361dee994309778300a6b77bf9ae689300b376c632a8c9c2197cb43027a5",
         "openrouter/elorian/glimpse": "56d5e4c6880528f548dd15e790ce1e4fe92b1e2fe589bfd496e80a24ac4417d1",
         "openrouter/liquid/lfm-2.5-24b-a2b": "dfcb05bc8282aed45c226c0f2966750bfb78fa29db0cf2e2e2bb39b0a0f621b3",
-        "openrouter/liquid/lfm-3-1.7b:free": "9800b9139683c2b63ab9abb9dadf879765df6406aabafe1b8fe35e2923885493",
-        "openrouter/liquid/lfm-3-1.7b": "9870998afc2c11c145d9c8c83b990c1b0bffec2a12277b87a0f77505e970d25d",
+        "openrouter/liquid/lfm-3-1.7b:free": "813c9671291bad7d9f01a2bf08dcfc8e4e67ff121623c8a46ef51b2efce99962",
+        "openrouter/liquid/lfm-3-1.7b": "9695ff5c0ac6c6b6a543576e89747f5a4ef285f160d770a5b375e4697af41c32",
         "openrouter/stepfun/step-5-preview": "eff84cd9aaf8cb1dd8b371ebf5a777389dc6d0e30c13d9c436f7cb9883e5c730",
         "openrouter/stepfun/step-3.7-flash": "32b94e3a805d0226c8ad5a9f8692abd8793265f3d3119f9828c385b0b0fb96dd",
         "kenari/claude-opus-4-7": "a7a8f455456d87183184e2799acbd7aa6222eb73ff1a7d7a5c61e3ae61842133",
@@ -4952,7 +4952,7 @@
         "nano-gpt/heabsy/cyberheabsy": "fc9b5e5acf2c8550554d50eb92c8f45e9b1debd1c4fa538b7d1906bd5529c425",
         "nano-gpt/Doctor-Shotgun/MS3.2-24B-Magnum-Diamond": "712eb7ace00dcac104694c734bad163fd96ab27856fe9af4ed89d7ae9533d30b",
         "nano-gpt/elorian/glimpse": "48d6a200ecce4cd3f0cb720a17a66a28ba965816b28a0c745f71d2bed5775292",
-        "nano-gpt/liquid/lfm-2.5-24b-a2b": "823a5b5d6a5946d8c26b37aecebf0dadbd776c55169aa724bbb667e32cf88736",
+        "nano-gpt/liquid/lfm-2.5-24b-a2b": "99ddd0895e5c3aff34a6e23b6eb4d1805e56eecc8e64ca653b66e6322b74cca3",
         "nano-gpt/liquid/lfm-2.5-2.6b": "db47b06e25d37ccd3e89b79b4315703dd85514ecf2a6198bd6f54927960050ed",
         "nano-gpt/stepfun/step-5-preview": "48134e6c3df07fbc5545603addab1f37a9553bf125533ec8eb1ff68b0c1ffba1",
         "nano-gpt/stepfun/step-3.7-flash:thinking": "3436f90eac9e183709e897b79397bfe773256e99c06d60e6d91c6d49777d87b7",
@@ -8655,8 +8655,8 @@
         "kilo/~moonshotai/kimi-latest": "4ec15e8ac5841daa40bafe4bdef6465a7590fa2e7ece32a2d85ebf88b31edbc5",
         "kilo/elorian/glimpse": "8de4126c69cfe8dd65e9f0cf827fd4e87126e1cea091ab594631dfac2b1a48ff",
         "kilo/liquid/lfm-2.5-24b-a2b": "6c5ad7935e2b9ade97ba61a3ca6b27e6f730c511d932d926b70b1f95177d4c9b",
-        "kilo/liquid/lfm-3-1.7b:free": "e9b3c159aa4c3496065607a35bb971bf387a02b71c3143ce4a35c4621ba713ee",
-        "kilo/liquid/lfm-3-1.7b": "420a005abb06fb9f1e1f323394e12759b857bd9ff943ff1207ed9f113c53fef2",
+        "kilo/liquid/lfm-3-1.7b:free": "414dc165c1e00fa404d91860c7c3e308caf7bd2d1e6dbd78ba89449c6069f86f",
+        "kilo/liquid/lfm-3-1.7b": "a1870144c7d7a8b3e14888192ea7468125df397dc5cd603e540bb37a4895e830",
         "kilo/stepfun/step-5-preview": "4a5b901394bc6dc314aef333ae5b360e73ca126925afa42023715051ecb69213",
         "kilo/stepfun/step-3.7-flash": "84ac2ba5b9cbf6cd2fcacb850f2700bd94cc01064ad73403c5e2509c95abadf8",
         "volcengine/glm-5-2-260617": "589e05dd8a6d0bd438ed38fb9158cdb53f00b9344f21e13c1b7b6aeeeaff342b",
@@ -11252,10 +11252,11 @@
         "chutes/Qwen/Qwen4-35B-A3B-TEE": "a53b2a96c590e47ce92cae0f9602178a46a85c53935c61049dfeb6adb7de3e09",
         "chutes/thinkingmachines/Inkling-2-Mini-TEE": "ab36ecfe8a509ccdb4fa282275636ce87e844766ff6ce73c3306c6d5a88da88f",
         "chutes/google/gemma-4-26B-A4B-it-TEE": "b01ff0e7bec5178f461074a77d9dbfb93ad8e332bd9249f8c34bf642378abf47",
-        "cortecs/qwen4-35b-a3b": "5a10c627998ec96df75a3e358012ef09b6ebacf4b083034b7aefec79c5d7bb5c"
+        "cortecs/qwen4-35b-a3b": "5a10c627998ec96df75a3e358012ef09b6ebacf4b083034b7aefec79c5d7bb5c",
+        "huggingface/LiquidAI/LFM3-1.7B": "b15f23e6d23ce8f2400748db0ecaa7104dd3fec658484d0dc38db9fdf3c74643"
       },
-      "lastAttempt": "2026-12-06T13:29:28.348Z",
-      "lastSuccess": "2026-12-06T13:29:28.348Z",
+      "lastAttempt": "2026-12-06T21:52:41.150Z",
+      "lastSuccess": "2026-12-06T21:52:41.150Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
@@ -11361,8 +11362,8 @@
         "deepseek-ai/deepseek-llm-7b-base": "d384b36051288b3fa6476af88c9026217c1e5ff388c88ab3ea47803b78813d7d",
         "deepseek-ai/deepseek-coder-33b-instruct": "b2394bf25af53669dcf2fa1814da440fe8e280f55ea5f5be4e12eb030138e67a"
       },
-      "lastAttempt": "2026-12-06T13:29:28.735Z",
-      "lastSuccess": "2026-12-06T13:29:28.735Z",
+      "lastAttempt": "2026-12-06T21:52:41.653Z",
+      "lastSuccess": "2026-12-06T21:52:41.653Z",
       "error": null
     },
     "huggingface:Qwen": {
@@ -11470,8 +11471,8 @@
         "Qwen/Qwen4-35B-A3B-FP8": "326fe2370e726164a15f3e550530a1af4b2f68e5fdcd24d5a546116b4439cd41",
         "Qwen/Qwen4-35B-A3B": "362f4790c78db28d9e54603acf56cf9f34f67292950268e0875f86af77d3fcb9"
       },
-      "lastAttempt": "2026-12-06T13:29:28.911Z",
-      "lastSuccess": "2026-12-06T13:29:28.911Z",
+      "lastAttempt": "2026-12-06T21:52:41.806Z",
+      "lastSuccess": "2026-12-06T21:52:41.806Z",
       "error": null
     },
     "huggingface:meta-llama": {
@@ -11547,8 +11548,8 @@
         "meta-llama/Llama-2-7b-chat": "c7ebf46c390f9d4e3abfbc91bd7f8e8c8eac907109ef98f7eb2534d6a35f0567",
         "meta-llama/Llama-2-7b": "86e1df82c191efebdb09d03b016bffbc348e7bf5cb5fee609d223937e80b464e"
       },
-      "lastAttempt": "2026-12-06T13:29:28.973Z",
-      "lastSuccess": "2026-12-06T13:29:28.973Z",
+      "lastAttempt": "2026-12-06T21:52:41.907Z",
+      "lastSuccess": "2026-12-06T21:52:41.907Z",
       "error": null
     },
     "huggingface:mistralai": {
@@ -11638,8 +11639,8 @@
         "mistralai/Mistral-7B-v0.1": "0a98a97181f20542d9bf8b67e453c1e16be3e82b349d05af26d23dc6029d7a0f",
         "mistralai/Mistral-Multimodal-Embed-1B": "83e4af2a6c6841720a2e9857d86dfa8d3ebdb27b9e99e5441791b7a35123e1f0"
       },
-      "lastAttempt": "2026-12-06T13:29:29.030Z",
-      "lastSuccess": "2026-12-06T13:29:29.030Z",
+      "lastAttempt": "2026-12-06T21:52:42.004Z",
+      "lastSuccess": "2026-12-06T21:52:42.004Z",
       "error": null
     },
     "huggingface:google": {
@@ -11748,8 +11749,8 @@
         "google/medgemma-2-26B-A4B-it": "71e52ab86bded9e1e65470d372afb8bab5bf02888b8dbff2a6363c50a2cefd29",
         "google/medgemma-2-E4B-it": "6c26c28e34e07d1f6a72416a90ebd52b3e5a03ccea091cfa41d62b8985827f27"
       },
-      "lastAttempt": "2026-12-06T13:29:29.086Z",
-      "lastSuccess": "2026-12-06T13:29:29.086Z",
+      "lastAttempt": "2026-12-06T21:52:42.096Z",
+      "lastSuccess": "2026-12-06T21:52:42.096Z",
       "error": null
     },
     "huggingface:microsoft": {
@@ -11865,8 +11866,8 @@
         "microsoft/Sico-GUI-2B": "47d651ff27dac571bde677fd4b3bb38873556065160bf1cd19fbef9a0af4dba4",
         "microsoft/Sico-GUI-0.8B": "5830fbd8e87357c3f69e5d9dd921a588fb2091c189d8aa9b4a1a207978bb2c32"
       },
-      "lastAttempt": "2026-12-06T13:29:29.145Z",
-      "lastSuccess": "2026-12-06T13:29:29.145Z",
+      "lastAttempt": "2026-12-06T21:52:42.198Z",
+      "lastSuccess": "2026-12-06T21:52:42.198Z",
       "error": null
     },
     "huggingface:nvidia": {
@@ -11992,8 +11993,8 @@
         "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16": "540e2deb99cd81603e939a33e1c395e01d8d462414007358318f77c76dca0be5",
         "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB": "cb7d09d4b361c6f5e7e7fd2f08f72ce9273419e8dae8059433e0bdbe5ad106c6"
       },
-      "lastAttempt": "2026-12-06T13:29:29.205Z",
-      "lastSuccess": "2026-12-06T13:29:29.205Z",
+      "lastAttempt": "2026-12-06T21:52:42.302Z",
+      "lastSuccess": "2026-12-06T21:52:42.302Z",
       "error": null
     },
     "huggingface:openai": {
@@ -12038,8 +12039,8 @@
         "openai/clip-vit-base-patch32": "95bad2bc71104857d541265fe25126289402b9959c745686224d3f75038e06ba",
         "openai/clip-vit-base-patch16": "ff56f0e0bf4408595e0fb6f59be697315ca766ae09757d19e5e9b59edb3ace97"
       },
-      "lastAttempt": "2026-12-06T13:29:29.266Z",
-      "lastSuccess": "2026-12-06T13:29:29.266Z",
+      "lastAttempt": "2026-12-06T21:52:42.401Z",
+      "lastSuccess": "2026-12-06T21:52:42.401Z",
       "error": null
     },
     "huggingface:allenai": {
@@ -12163,8 +12164,8 @@
         "allenai/Molmo3-4B": "c024d4d5036559f293713c96a6fb3c98af63dda0cd2ea6facc7af4dc342f2f3e",
         "allenai/vernier": "ced47d5991deaf818b5047683f93cd8417577dca0282de91fd4533e18fbc31a1"
       },
-      "lastAttempt": "2026-12-06T13:29:29.326Z",
-      "lastSuccess": "2026-12-06T13:29:29.326Z",
+      "lastAttempt": "2026-12-06T21:52:42.495Z",
+      "lastSuccess": "2026-12-06T21:52:42.495Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
@@ -12194,8 +12195,8 @@
         "MiniMaxAI/MiniMax-VL-01": "3ab1204ee974808df282a8899aac834a98e62ea8f58c4aefeffb5138de00c2b2",
         "MiniMaxAI/MiniMax-Text-01": "cc43306d91ca2746360ce99ceed49828e8bd57c2d8b939cb7c7928da91c2e014"
       },
-      "lastAttempt": "2026-12-06T13:29:29.385Z",
-      "lastSuccess": "2026-12-06T13:29:29.385Z",
+      "lastAttempt": "2026-12-06T21:52:42.591Z",
+      "lastSuccess": "2026-12-06T21:52:42.591Z",
       "error": null
     },
     "huggingface:moonshotai": {
@@ -12221,8 +12222,8 @@
         "moonshotai/Moonlight-16B-A3B-Instruct": "e28889073bcc17d3cc5ed7ea70ca8a204acba70441f4315738f0cfa1c613d9b2",
         "moonshotai/Moonlight-16B-A3B": "30893c2b3de2873c2e035e641ff1f5bcfd958fc6d975ef5a8178b2704eb0afae"
       },
-      "lastAttempt": "2026-12-06T13:29:29.436Z",
-      "lastSuccess": "2026-12-06T13:29:29.436Z",
+      "lastAttempt": "2026-12-06T21:52:42.683Z",
+      "lastSuccess": "2026-12-06T21:52:42.683Z",
       "error": null
     },
     "huggingface:zai-org": {
@@ -12328,8 +12329,8 @@
         "zai-org/MSAGPT": "bad104486efee2a8e77004e0ea8df46fe85060811ffe034a2c0a48df0a082fae",
         "zai-org/cogvlm2-llama3-chat-19B-tgi": "fcec6f7f858b858387f24914cc8918b230de10b81229cdc8c2f9401752e7c5de"
       },
-      "lastAttempt": "2026-12-06T13:29:29.486Z",
-      "lastSuccess": "2026-12-06T13:29:29.486Z",
+      "lastAttempt": "2026-12-06T21:52:42.776Z",
+      "lastSuccess": "2026-12-06T21:52:42.776Z",
       "error": null
     },
     "huggingface:tencent": {
@@ -12452,12 +12453,96 @@
         "tencent/WeMM-Decision-35B-A3B": "f322c284570701c571ce2d6d34c3eb9ab35b2fe50860d7dc0c60f938121e70f7",
         "tencent/WeMM-Decision-27B": "e32e81d71220d4b551eba4e4229ddb1d7ece78586d116801ee642bca22a4c06c"
       },
-      "lastAttempt": "2026-12-06T13:29:29.542Z",
-      "lastSuccess": "2026-12-06T13:29:29.542Z",
+      "lastAttempt": "2026-12-06T21:52:42.888Z",
+      "lastSuccess": "2026-12-06T21:52:42.888Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "huggingface/LiquidAI/LFM3-1.7B",
+      "name": "LFM3-1.7B",
+      "modelId": "LiquidAI/LFM3-1.7B",
+      "provider": "Hugging Face",
+      "url": "https://models.dev/?search=LiquidAI%2FLFM3-1.7B",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "new",
+      "eventId": "models.dev:huggingface/LiquidAI/LFM3-1.7B:b15f23e6d23ce8f2400748db0ecaa7104dd3fec658484d0dc38db9fdf3c74643"
+    },
+    {
+      "id": "nano-gpt/liquid/lfm-2.5-24b-a2b",
+      "name": "LFM2.5 24B A2B",
+      "modelId": "liquid/lfm-2.5-24b-a2b",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=liquid%2Flfm-2.5-24b-a2b",
+      "publishedAt": "2026-10-13",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:nano-gpt/liquid/lfm-2.5-24b-a2b:99ddd0895e5c3aff34a6e23b6eb4d1805e56eecc8e64ca653b66e6322b74cca3"
+    },
+    {
+      "id": "kilo/liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "modelId": "liquid/lfm-3-1.7b",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/liquid/lfm-3-1.7b:a1870144c7d7a8b3e14888192ea7468125df397dc5cd603e540bb37a4895e830"
+    },
+    {
+      "id": "kilo/liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "modelId": "liquid/lfm-3-1.7b:free",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b%3Afree",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/liquid/lfm-3-1.7b:free:414dc165c1e00fa404d91860c7c3e308caf7bd2d1e6dbd78ba89449c6069f86f"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b",
+      "name": "LFM3-1.7B",
+      "modelId": "liquid/lfm-3-1.7b",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:openrouter/liquid/lfm-3-1.7b:9695ff5c0ac6c6b6a543576e89747f5a4ef285f160d770a5b375e4697af41c32"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b:free",
+      "name": "LFM3-1.7B (free)",
+      "modelId": "liquid/lfm-3-1.7b:free",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b%3Afree",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:openrouter/liquid/lfm-3-1.7b:free:813c9671291bad7d9f01a2bf08dcfc8e4e67ff121623c8a46ef51b2efce99962"
+    },
     {
       "id": "nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
       "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
@@ -26373,90 +26458,6 @@
       "observedAt": "2026-11-26T01:47:12.369Z",
       "kind": "new",
       "eventId": "models.dev:edenai/voxtral-mini-3b-2507:7402f81aa2705d65b6390cf15f9214ddeb3788c7194185faf757482091520cae"
-    },
-    {
-      "id": "edenai/llama-3.1-nemotron-70b-instruct",
-      "name": "Llama 3.1 Nemotron 70B Instruct",
-      "modelId": "llama-3.1-nemotron-70b-instruct",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=llama-3.1-nemotron-70b-instruct",
-      "publishedAt": "2025-04-15",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/llama-3.1-nemotron-70b-instruct:cc5a263d20505ac01a8348143cd53632ff5ad6a38288ef452a7ee11ab6fa034b"
-    },
-    {
-      "id": "edenai/command-r-plus-08-2024",
-      "name": "Command R+",
-      "modelId": "command-r-plus-08-2024",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=command-r-plus-08-2024",
-      "publishedAt": "2024-08-30",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/command-r-plus-08-2024:54a1a5d5fef98dd65a71b5a015051c60fff5e2192845b80afe31f440b4287ad4"
-    },
-    {
-      "id": "edenai/minimax-m2.5",
-      "name": "MiniMax-M2.5",
-      "modelId": "minimax-m2.5",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=minimax-m2.5",
-      "publishedAt": "2026-02-12",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/minimax-m2.5:d103c0c3c7dd1692976a6608e7f799e1a653161bb9222f2c180b4eeb1ac2d90b"
-    },
-    {
-      "id": "edenai/claude-opus-5",
-      "name": "Claude Opus 5",
-      "modelId": "claude-opus-5",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=claude-opus-5",
-      "publishedAt": "2026-07-24",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/claude-opus-5:a2bfc93c5057ab9dca2ce2d05225b104d6f5b1134c5809c412f7bcb91116f75f"
-    },
-    {
-      "id": "edenai/command-r7b-12-2024",
-      "name": "Command R7B",
-      "modelId": "command-r7b-12-2024",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=command-r7b-12-2024",
-      "publishedAt": "2024-12-13",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/command-r7b-12-2024:9c0b517c8dccf2fe92806df2976b269ca38aad3af24525df209b44ba6ed38d03"
-    },
-    {
-      "id": "edenai/gpt-4o-2024-11-20",
-      "name": "GPT-4o (2024-11-20)",
-      "modelId": "gpt-4o-2024-11-20",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=gpt-4o-2024-11-20",
-      "publishedAt": "2024-11-20",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/gpt-4o-2024-11-20:1f0cd950076b954f5e82104669765820cdbcf01af3e489674563b117b877b50a"
     }
   ]
 }

@@ -1,78 +1,162 @@
 {
-  "generatedAt": "2026-12-06T13:29:29.608Z",
+  "generatedAt": "2026-12-06T21:52:43.090Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-06T13:29:28.348Z",
-      "lastSuccess": "2026-12-06T13:29:28.348Z",
+      "lastAttempt": "2026-12-06T21:52:41.150Z",
+      "lastSuccess": "2026-12-06T21:52:41.150Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-06T13:29:28.735Z",
-      "lastSuccess": "2026-12-06T13:29:28.735Z",
+      "lastAttempt": "2026-12-06T21:52:41.653Z",
+      "lastSuccess": "2026-12-06T21:52:41.653Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-06T13:29:28.911Z",
-      "lastSuccess": "2026-12-06T13:29:28.911Z",
+      "lastAttempt": "2026-12-06T21:52:41.806Z",
+      "lastSuccess": "2026-12-06T21:52:41.806Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-06T13:29:28.973Z",
-      "lastSuccess": "2026-12-06T13:29:28.973Z",
+      "lastAttempt": "2026-12-06T21:52:41.907Z",
+      "lastSuccess": "2026-12-06T21:52:41.907Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-06T13:29:29.030Z",
-      "lastSuccess": "2026-12-06T13:29:29.030Z",
+      "lastAttempt": "2026-12-06T21:52:42.004Z",
+      "lastSuccess": "2026-12-06T21:52:42.004Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-06T13:29:29.086Z",
-      "lastSuccess": "2026-12-06T13:29:29.086Z",
+      "lastAttempt": "2026-12-06T21:52:42.096Z",
+      "lastSuccess": "2026-12-06T21:52:42.096Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-06T13:29:29.145Z",
-      "lastSuccess": "2026-12-06T13:29:29.145Z",
+      "lastAttempt": "2026-12-06T21:52:42.198Z",
+      "lastSuccess": "2026-12-06T21:52:42.198Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-06T13:29:29.205Z",
-      "lastSuccess": "2026-12-06T13:29:29.205Z",
+      "lastAttempt": "2026-12-06T21:52:42.302Z",
+      "lastSuccess": "2026-12-06T21:52:42.302Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-06T13:29:29.266Z",
-      "lastSuccess": "2026-12-06T13:29:29.266Z",
+      "lastAttempt": "2026-12-06T21:52:42.401Z",
+      "lastSuccess": "2026-12-06T21:52:42.401Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-06T13:29:29.326Z",
-      "lastSuccess": "2026-12-06T13:29:29.326Z",
+      "lastAttempt": "2026-12-06T21:52:42.495Z",
+      "lastSuccess": "2026-12-06T21:52:42.495Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-06T13:29:29.385Z",
-      "lastSuccess": "2026-12-06T13:29:29.385Z",
+      "lastAttempt": "2026-12-06T21:52:42.591Z",
+      "lastSuccess": "2026-12-06T21:52:42.591Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-06T13:29:29.436Z",
-      "lastSuccess": "2026-12-06T13:29:29.436Z",
+      "lastAttempt": "2026-12-06T21:52:42.683Z",
+      "lastSuccess": "2026-12-06T21:52:42.683Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-06T13:29:29.486Z",
-      "lastSuccess": "2026-12-06T13:29:29.486Z",
+      "lastAttempt": "2026-12-06T21:52:42.776Z",
+      "lastSuccess": "2026-12-06T21:52:42.776Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-06T13:29:29.542Z",
-      "lastSuccess": "2026-12-06T13:29:29.542Z",
+      "lastAttempt": "2026-12-06T21:52:42.888Z",
+      "lastSuccess": "2026-12-06T21:52:42.888Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "huggingface/LiquidAI/LFM3-1.7B",
+      "name": "LFM3-1.7B",
+      "modelId": "LiquidAI/LFM3-1.7B",
+      "provider": "Hugging Face",
+      "url": "https://models.dev/?search=LiquidAI%2FLFM3-1.7B",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "new",
+      "eventId": "models.dev:huggingface/LiquidAI/LFM3-1.7B:b15f23e6d23ce8f2400748db0ecaa7104dd3fec658484d0dc38db9fdf3c74643"
+    },
+    {
+      "id": "nano-gpt/liquid/lfm-2.5-24b-a2b",
+      "name": "LFM2.5 24B A2B",
+      "modelId": "liquid/lfm-2.5-24b-a2b",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=liquid%2Flfm-2.5-24b-a2b",
+      "publishedAt": "2026-10-13",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:nano-gpt/liquid/lfm-2.5-24b-a2b:99ddd0895e5c3aff34a6e23b6eb4d1805e56eecc8e64ca653b66e6322b74cca3"
+    },
+    {
+      "id": "kilo/liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "modelId": "liquid/lfm-3-1.7b",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/liquid/lfm-3-1.7b:a1870144c7d7a8b3e14888192ea7468125df397dc5cd603e540bb37a4895e830"
+    },
+    {
+      "id": "kilo/liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "modelId": "liquid/lfm-3-1.7b:free",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b%3Afree",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/liquid/lfm-3-1.7b:free:414dc165c1e00fa404d91860c7c3e308caf7bd2d1e6dbd78ba89449c6069f86f"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b",
+      "name": "LFM3-1.7B",
+      "modelId": "liquid/lfm-3-1.7b",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:openrouter/liquid/lfm-3-1.7b:9695ff5c0ac6c6b6a543576e89747f5a4ef285f160d770a5b375e4697af41c32"
+    },
+    {
+      "id": "openrouter/liquid/lfm-3-1.7b:free",
+      "name": "LFM3-1.7B (free)",
+      "modelId": "liquid/lfm-3-1.7b:free",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=liquid%2Flfm-3-1.7b%3Afree",
+      "publishedAt": "2026-10-27",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-06T21:52:41.150Z",
+      "kind": "updated",
+      "eventId": "models.dev:openrouter/liquid/lfm-3-1.7b:free:813c9671291bad7d9f01a2bf08dcfc8e4e67ff121623c8a46ef51b2efce99962"
+    },
     {
       "id": "nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
       "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
@@ -13988,90 +14072,6 @@
       "observedAt": "2026-11-26T01:47:12.369Z",
       "kind": "new",
       "eventId": "models.dev:edenai/voxtral-mini-3b-2507:7402f81aa2705d65b6390cf15f9214ddeb3788c7194185faf757482091520cae"
-    },
-    {
-      "id": "edenai/llama-3.1-nemotron-70b-instruct",
-      "name": "Llama 3.1 Nemotron 70B Instruct",
-      "modelId": "llama-3.1-nemotron-70b-instruct",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=llama-3.1-nemotron-70b-instruct",
-      "publishedAt": "2025-04-15",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/llama-3.1-nemotron-70b-instruct:cc5a263d20505ac01a8348143cd53632ff5ad6a38288ef452a7ee11ab6fa034b"
-    },
-    {
-      "id": "edenai/command-r-plus-08-2024",
-      "name": "Command R+",
-      "modelId": "command-r-plus-08-2024",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=command-r-plus-08-2024",
-      "publishedAt": "2024-08-30",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/command-r-plus-08-2024:54a1a5d5fef98dd65a71b5a015051c60fff5e2192845b80afe31f440b4287ad4"
-    },
-    {
-      "id": "edenai/minimax-m2.5",
-      "name": "MiniMax-M2.5",
-      "modelId": "minimax-m2.5",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=minimax-m2.5",
-      "publishedAt": "2026-02-12",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/minimax-m2.5:d103c0c3c7dd1692976a6608e7f799e1a653161bb9222f2c180b4eeb1ac2d90b"
-    },
-    {
-      "id": "edenai/claude-opus-5",
-      "name": "Claude Opus 5",
-      "modelId": "claude-opus-5",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=claude-opus-5",
-      "publishedAt": "2026-07-24",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/claude-opus-5:a2bfc93c5057ab9dca2ce2d05225b104d6f5b1134c5809c412f7bcb91116f75f"
-    },
-    {
-      "id": "edenai/command-r7b-12-2024",
-      "name": "Command R7B",
-      "modelId": "command-r7b-12-2024",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=command-r7b-12-2024",
-      "publishedAt": "2024-12-13",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/command-r7b-12-2024:9c0b517c8dccf2fe92806df2976b269ca38aad3af24525df209b44ba6ed38d03"
-    },
-    {
-      "id": "edenai/gpt-4o-2024-11-20",
-      "name": "GPT-4o (2024-11-20)",
-      "modelId": "gpt-4o-2024-11-20",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=gpt-4o-2024-11-20",
-      "publishedAt": "2024-11-20",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/gpt-4o-2024-11-20:1f0cd950076b954f5e82104669765820cdbcf01af3e489674563b117b877b50a"
     }
   ]
 }
