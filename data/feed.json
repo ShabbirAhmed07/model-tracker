@@ -1,78 +1,92 @@
 {
-  "generatedAt": "2026-12-06T21:52:43.090Z",
+  "generatedAt": "2026-12-07T03:30:39.642Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-06T21:52:41.150Z",
-      "lastSuccess": "2026-12-06T21:52:41.150Z",
+      "lastAttempt": "2026-12-07T03:30:38.544Z",
+      "lastSuccess": "2026-12-07T03:30:38.544Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-06T21:52:41.653Z",
-      "lastSuccess": "2026-12-06T21:52:41.653Z",
+      "lastAttempt": "2026-12-07T03:30:38.892Z",
+      "lastSuccess": "2026-12-07T03:30:38.892Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-06T21:52:41.806Z",
-      "lastSuccess": "2026-12-06T21:52:41.806Z",
+      "lastAttempt": "2026-12-07T03:30:39.000Z",
+      "lastSuccess": "2026-12-07T03:30:39.000Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-06T21:52:41.907Z",
-      "lastSuccess": "2026-12-06T21:52:41.907Z",
+      "lastAttempt": "2026-12-07T03:30:39.055Z",
+      "lastSuccess": "2026-12-07T03:30:39.055Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-06T21:52:42.004Z",
-      "lastSuccess": "2026-12-06T21:52:42.004Z",
+      "lastAttempt": "2026-12-07T03:30:39.107Z",
+      "lastSuccess": "2026-12-07T03:30:39.107Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-06T21:52:42.096Z",
-      "lastSuccess": "2026-12-06T21:52:42.096Z",
+      "lastAttempt": "2026-12-07T03:30:39.158Z",
+      "lastSuccess": "2026-12-07T03:30:39.158Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-06T21:52:42.198Z",
-      "lastSuccess": "2026-12-06T21:52:42.198Z",
+      "lastAttempt": "2026-12-07T03:30:39.215Z",
+      "lastSuccess": "2026-12-07T03:30:39.215Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-06T21:52:42.302Z",
-      "lastSuccess": "2026-12-06T21:52:42.302Z",
+      "lastAttempt": "2026-12-07T03:30:39.265Z",
+      "lastSuccess": "2026-12-07T03:30:39.265Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-06T21:52:42.401Z",
-      "lastSuccess": "2026-12-06T21:52:42.401Z",
+      "lastAttempt": "2026-12-07T03:30:39.338Z",
+      "lastSuccess": "2026-12-07T03:30:39.338Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-06T21:52:42.495Z",
-      "lastSuccess": "2026-12-06T21:52:42.495Z",
+      "lastAttempt": "2026-12-07T03:30:39.387Z",
+      "lastSuccess": "2026-12-07T03:30:39.387Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-06T21:52:42.591Z",
-      "lastSuccess": "2026-12-06T21:52:42.591Z",
+      "lastAttempt": "2026-12-07T03:30:39.443Z",
+      "lastSuccess": "2026-12-07T03:30:39.443Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-06T21:52:42.683Z",
-      "lastSuccess": "2026-12-06T21:52:42.683Z",
+      "lastAttempt": "2026-12-07T03:30:39.488Z",
+      "lastSuccess": "2026-12-07T03:30:39.488Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-06T21:52:42.776Z",
-      "lastSuccess": "2026-12-06T21:52:42.776Z",
+      "lastAttempt": "2026-12-07T03:30:39.531Z",
+      "lastSuccess": "2026-12-07T03:30:39.531Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-06T21:52:42.888Z",
-      "lastSuccess": "2026-12-06T21:52:42.888Z",
+      "lastAttempt": "2026-12-07T03:30:39.581Z",
+      "lastSuccess": "2026-12-07T03:30:39.581Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "llmgateway-providers/consensusprotocol/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B (consensusprotocol)",
+      "modelId": "consensusprotocol/qwen4-35b-a3b",
+      "provider": "LLM Gateway",
+      "url": "https://models.dev/?search=consensusprotocol%2Fqwen4-35b-a3b",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-07T03:30:38.544Z",
+      "kind": "new",
+      "eventId": "models.dev:llmgateway-providers/consensusprotocol/qwen4-35b-a3b:38937a58b079f711a4eec1050834a850c408c1cdbef635aff3cfc4444e168ebf"
+    },
     {
       "id": "huggingface/LiquidAI/LFM3-1.7B",
       "name": "LFM3-1.7B",
@@ -14058,20 +14072,6 @@
       "observedAt": "2026-11-26T01:47:12.369Z",
       "kind": "new",
       "eventId": "models.dev:edenai/deepseek-v3:4513708f5ff41be4de55102460dd19b1f522b3ca212ed44f929a230a28366073"
-    },
-    {
-      "id": "edenai/voxtral-mini-3b-2507",
-      "name": "Voxtral Mini 3B 2507",
-      "modelId": "voxtral-mini-3b-2507",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=voxtral-mini-3b-2507",
-      "publishedAt": "2025-07-15",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-11-26T01:47:12.369Z",
-      "kind": "new",
-      "eventId": "models.dev:edenai/voxtral-mini-3b-2507:7402f81aa2705d65b6390cf15f9214ddeb3788c7194185faf757482091520cae"
     }
   ]
 }
