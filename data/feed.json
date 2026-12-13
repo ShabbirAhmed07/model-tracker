@@ -1,78 +1,148 @@
 {
-  "generatedAt": "2026-12-13T06:26:15.958Z",
+  "generatedAt": "2026-12-13T23:47:54.831Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-13T06:26:14.221Z",
-      "lastSuccess": "2026-12-13T06:26:14.221Z",
+      "lastAttempt": "2026-12-13T23:47:53.299Z",
+      "lastSuccess": "2026-12-13T23:47:53.299Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-13T06:26:14.531Z",
-      "lastSuccess": "2026-12-13T06:26:14.531Z",
+      "lastAttempt": "2026-12-13T23:47:53.746Z",
+      "lastSuccess": "2026-12-13T23:47:53.746Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-13T06:26:14.668Z",
-      "lastSuccess": "2026-12-13T06:26:14.668Z",
+      "lastAttempt": "2026-12-13T23:47:53.861Z",
+      "lastSuccess": "2026-12-13T23:47:53.861Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-13T06:26:14.776Z",
-      "lastSuccess": "2026-12-13T06:26:14.776Z",
+      "lastAttempt": "2026-12-13T23:47:53.946Z",
+      "lastSuccess": "2026-12-13T23:47:53.946Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-13T06:26:14.884Z",
-      "lastSuccess": "2026-12-13T06:26:14.884Z",
+      "lastAttempt": "2026-12-13T23:47:54.035Z",
+      "lastSuccess": "2026-12-13T23:47:54.035Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-13T06:26:14.989Z",
-      "lastSuccess": "2026-12-13T06:26:14.989Z",
+      "lastAttempt": "2026-12-13T23:47:54.112Z",
+      "lastSuccess": "2026-12-13T23:47:54.112Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-13T06:26:15.093Z",
-      "lastSuccess": "2026-12-13T06:26:15.093Z",
+      "lastAttempt": "2026-12-13T23:47:54.193Z",
+      "lastSuccess": "2026-12-13T23:47:54.193Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-13T06:26:15.203Z",
-      "lastSuccess": "2026-12-13T06:26:15.203Z",
+      "lastAttempt": "2026-12-13T23:47:54.278Z",
+      "lastSuccess": "2026-12-13T23:47:54.278Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-13T06:26:15.312Z",
-      "lastSuccess": "2026-12-13T06:26:15.312Z",
+      "lastAttempt": "2026-12-13T23:47:54.360Z",
+      "lastSuccess": "2026-12-13T23:47:54.360Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-13T06:26:15.407Z",
-      "lastSuccess": "2026-12-13T06:26:15.407Z",
+      "lastAttempt": "2026-12-13T23:47:54.441Z",
+      "lastSuccess": "2026-12-13T23:47:54.441Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-13T06:26:15.524Z",
-      "lastSuccess": "2026-12-13T06:26:15.524Z",
+      "lastAttempt": "2026-12-13T23:47:54.521Z",
+      "lastSuccess": "2026-12-13T23:47:54.521Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-13T06:26:15.626Z",
-      "lastSuccess": "2026-12-13T06:26:15.626Z",
+      "lastAttempt": "2026-12-13T23:47:54.595Z",
+      "lastSuccess": "2026-12-13T23:47:54.595Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-13T06:26:15.729Z",
-      "lastSuccess": "2026-12-13T06:26:15.729Z",
+      "lastAttempt": "2026-12-13T23:47:54.664Z",
+      "lastSuccess": "2026-12-13T23:47:54.664Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-13T06:26:15.834Z",
-      "lastSuccess": "2026-12-13T06:26:15.834Z",
+      "lastAttempt": "2026-12-13T23:47:54.748Z",
+      "lastSuccess": "2026-12-13T23:47:54.748Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "saygm/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "modelId": "gpt-6.3-astra",
+      "provider": "SayGM",
+      "url": "https://models.dev/?search=gpt-6.3-astra",
+      "publishedAt": "2026-12-11",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-13T23:47:53.299Z",
+      "kind": "new",
+      "eventId": "models.dev:saygm/gpt-6.3-astra:46350dfe1f7be2fde97506e4ca1c61d7972fc82e4c421ae563bb140b871e5ef7"
+    },
+    {
+      "id": "synthetic/hf:Amazon-FMR/Ergo",
+      "name": "Amazon Ergo",
+      "modelId": "hf:Amazon-FMR/Ergo",
+      "provider": "Synthetic",
+      "url": "https://models.dev/?search=hf%3AAmazon-FMR%2FErgo",
+      "publishedAt": "2026-12-01",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-13T23:47:53.299Z",
+      "kind": "new",
+      "eventId": "models.dev:synthetic/hf:Amazon-FMR/Ergo:72c1139d53bf59d162e8b245af6ca7cc73bec3d43942e3a1f247bbfabd345ef1"
+    },
+    {
+      "id": "orcarouter/openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "modelId": "openai/gpt-6.3-astra",
+      "provider": "OrcaRouter",
+      "url": "https://models.dev/?search=openai%2Fgpt-6.3-astra",
+      "publishedAt": "2026-12-11",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-13T23:47:53.299Z",
+      "kind": "new",
+      "eventId": "models.dev:orcarouter/openai/gpt-6.3-astra:20c821ece4d08e25e6e253603d3d3dd43fffb4f34219be810f11483cd7b53b8f"
+    },
+    {
+      "id": "cloudcode/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "modelId": "kimi-k3.1-pro",
+      "provider": "CloudCode.ONE",
+      "url": "https://models.dev/?search=kimi-k3.1-pro",
+      "publishedAt": "2026-10-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-13T23:47:53.299Z",
+      "kind": "new",
+      "eventId": "models.dev:cloudcode/kimi-k3.1-pro:f1cc5d02228cb1fa9bc37252d8992e81f160464d83f06af962bd6af65cadd154"
+    },
+    {
+      "id": "scx-ai/GLM-5.4",
+      "name": "GLM-5.4",
+      "modelId": "GLM-5.4",
+      "provider": "SCX.ai",
+      "url": "https://models.dev/?search=GLM-5.4",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-13T23:47:53.299Z",
+      "kind": "new",
+      "eventId": "models.dev:scx-ai/GLM-5.4:ee2a4ffdb7052dd99d420caf3d367006c294d780b6f87cd6ddd8899345c774d1"
+    },
     {
       "id": "nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
       "name": "diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
@@ -14002,76 +14072,6 @@
       "observedAt": "2026-12-02T13:53:25.841Z",
       "kind": "new",
       "eventId": "models.dev:kimchi/deepseek-v4.1-flash-1017:8e48a615be39cbd5ff457693358570534a58df1421a40f9609f8243f69c27394"
-    },
-    {
-      "id": "kimchi/deepseek-v4-flash-0731",
-      "name": "DeepSeek-V4-Flash-0731",
-      "modelId": "deepseek-v4-flash-0731",
-      "provider": "Kimchi Inference",
-      "url": "https://models.dev/?search=deepseek-v4-flash-0731",
-      "publishedAt": "2026-07-31",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-02T13:53:25.841Z",
-      "kind": "new",
-      "eventId": "models.dev:kimchi/deepseek-v4-flash-0731:efdabc03cbfdfb4864ad2cc5bf726300ad22021d1d20511b1ff47fe48f72c22e"
-    },
-    {
-      "id": "kimchi/glm-5.3-flash",
-      "name": "GLM-5.3-Flash",
-      "modelId": "glm-5.3-flash",
-      "provider": "Kimchi Inference",
-      "url": "https://models.dev/?search=glm-5.3-flash",
-      "publishedAt": "2026-08-26",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-02T13:53:25.841Z",
-      "kind": "new",
-      "eventId": "models.dev:kimchi/glm-5.3-flash:a43c1edf05b09139ffe7367bcdf91e735d082406b3ca5e61f99f72339aa5cb9e"
-    },
-    {
-      "id": "kimchi/gemma-4-31b",
-      "name": "Gemma 4 31B",
-      "modelId": "gemma-4-31b",
-      "provider": "Kimchi Inference",
-      "url": "https://models.dev/?search=gemma-4-31b",
-      "publishedAt": "2026-04-02",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-02T13:53:25.841Z",
-      "kind": "new",
-      "eventId": "models.dev:kimchi/gemma-4-31b:e50394dee8d27d2fc2c175baa14fb544c90c19fbb6a2c4fe2cb58123c4fe2afa"
-    },
-    {
-      "id": "openrouter/z-ai/glm-5.4",
-      "name": "GLM-5.4",
-      "modelId": "z-ai/glm-5.4",
-      "provider": "OpenRouter",
-      "url": "https://models.dev/?search=z-ai%2Fglm-5.4",
-      "publishedAt": "2026-11-23",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-02T13:53:25.841Z",
-      "kind": "new",
-      "eventId": "models.dev:openrouter/z-ai/glm-5.4:dd384894dfe3d19d00d561f639d2cc0aac50624e99924b18dbf12971fbb16e30"
-    },
-    {
-      "id": "openrouter/z-ai/glm-5.3-flashx",
-      "name": "GLM-5.3-FlashX",
-      "modelId": "z-ai/glm-5.3-flashx",
-      "provider": "OpenRouter",
-      "url": "https://models.dev/?search=z-ai%2Fglm-5.3-flashx",
-      "publishedAt": "2026-09-18",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-02T13:53:25.841Z",
-      "kind": "updated",
-      "eventId": "models.dev:openrouter/z-ai/glm-5.3-flashx:da4b0b7a8ff1a3d4ad7e104069fa61a08800a56ab87e19e1626b27af319ff31a"
     }
   ]
 }
