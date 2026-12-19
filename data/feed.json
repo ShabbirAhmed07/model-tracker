@@ -1,78 +1,218 @@
 {
-  "generatedAt": "2026-12-19T05:11:52.599Z",
+  "generatedAt": "2026-12-19T12:06:28.205Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-19T05:11:50.922Z",
-      "lastSuccess": "2026-12-19T05:11:50.922Z",
+      "lastAttempt": "2026-12-19T12:06:26.830Z",
+      "lastSuccess": "2026-12-19T12:06:26.830Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-19T05:11:51.415Z",
-      "lastSuccess": "2026-12-19T05:11:51.415Z",
+      "lastAttempt": "2026-12-19T12:06:27.212Z",
+      "lastSuccess": "2026-12-19T12:06:27.212Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-19T05:11:51.535Z",
-      "lastSuccess": "2026-12-19T05:11:51.535Z",
+      "lastAttempt": "2026-12-19T12:06:27.387Z",
+      "lastSuccess": "2026-12-19T12:06:27.387Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-19T05:11:51.625Z",
-      "lastSuccess": "2026-12-19T05:11:51.625Z",
+      "lastAttempt": "2026-12-19T12:06:27.453Z",
+      "lastSuccess": "2026-12-19T12:06:27.453Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-19T05:11:51.712Z",
-      "lastSuccess": "2026-12-19T05:11:51.712Z",
+      "lastAttempt": "2026-12-19T12:06:27.517Z",
+      "lastSuccess": "2026-12-19T12:06:27.517Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-19T05:11:51.803Z",
-      "lastSuccess": "2026-12-19T05:11:51.803Z",
+      "lastAttempt": "2026-12-19T12:06:27.584Z",
+      "lastSuccess": "2026-12-19T12:06:27.584Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-19T05:11:51.898Z",
-      "lastSuccess": "2026-12-19T05:11:51.898Z",
+      "lastAttempt": "2026-12-19T12:06:27.656Z",
+      "lastSuccess": "2026-12-19T12:06:27.656Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-19T05:11:51.991Z",
-      "lastSuccess": "2026-12-19T05:11:51.991Z",
+      "lastAttempt": "2026-12-19T12:06:27.733Z",
+      "lastSuccess": "2026-12-19T12:06:27.733Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-19T05:11:52.083Z",
-      "lastSuccess": "2026-12-19T05:11:52.083Z",
+      "lastAttempt": "2026-12-19T12:06:27.808Z",
+      "lastSuccess": "2026-12-19T12:06:27.808Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-19T05:11:52.172Z",
-      "lastSuccess": "2026-12-19T05:11:52.172Z",
+      "lastAttempt": "2026-12-19T12:06:27.873Z",
+      "lastSuccess": "2026-12-19T12:06:27.873Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-19T05:11:52.262Z",
-      "lastSuccess": "2026-12-19T05:11:52.262Z",
+      "lastAttempt": "2026-12-19T12:06:27.955Z",
+      "lastSuccess": "2026-12-19T12:06:27.955Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-19T05:11:52.343Z",
-      "lastSuccess": "2026-12-19T05:11:52.343Z",
+      "lastAttempt": "2026-12-19T12:06:28.013Z",
+      "lastSuccess": "2026-12-19T12:06:28.013Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-19T05:11:52.421Z",
-      "lastSuccess": "2026-12-19T05:11:52.421Z",
+      "lastAttempt": "2026-12-19T12:06:28.070Z",
+      "lastSuccess": "2026-12-19T12:06:28.070Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-19T05:11:52.510Z",
-      "lastSuccess": "2026-12-19T05:11:52.510Z",
+      "lastAttempt": "2026-12-19T12:06:28.137Z",
+      "lastSuccess": "2026-12-19T12:06:28.137Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "openrouter/prime-intellect/intellect-4",
+      "name": "INTELLECT-4",
+      "modelId": "prime-intellect/intellect-4",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=prime-intellect%2Fintellect-4",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/prime-intellect/intellect-4:55762da4c4d4529a2ce9d0735f346b115da95ac1c75b966a043e798e7d2eb98b"
+    },
+    {
+      "id": "openrouter/prime-intellect/intellect-4:free",
+      "name": "INTELLECT-4 (free)",
+      "modelId": "prime-intellect/intellect-4:free",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=prime-intellect%2Fintellect-4%3Afree",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/prime-intellect/intellect-4:free:f5c533a1dc29e797d385d63f15a338c1655e240ee843111204ad74adda98f187"
+    },
+    {
+      "id": "llmgateway-providers/google-vertex/gemini-helium",
+      "name": "Gemini Helium (Google Vertex AI)",
+      "modelId": "google-vertex/gemini-helium",
+      "provider": "LLM Gateway",
+      "url": "https://models.dev/?search=google-vertex%2Fgemini-helium",
+      "publishedAt": "2026-12-18",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:llmgateway-providers/google-vertex/gemini-helium:9cc595379331f9da9325a9e2845e66bfa0ba11e70f8921eb4a8ae751225afff1"
+    },
+    {
+      "id": "kilo/prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "modelId": "prime-intellect/intellect-4",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=prime-intellect%2Fintellect-4",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/prime-intellect/intellect-4:85c90ada4e8247dacbef5aa069347961258019f9ded583d5b04516df61dc37ea"
+    },
+    {
+      "id": "kilo/prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "modelId": "prime-intellect/intellect-4:free",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=prime-intellect%2Fintellect-4%3Afree",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/prime-intellect/intellect-4:free:159406043d9acdfbdf3b1d9c476a1198088874aae0b200abf27282c05c19325d"
+    },
+    {
+      "id": "opencode/kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "modelId": "kimi-k3.1-pro-fast",
+      "provider": "OpenCode",
+      "url": "https://models.dev/?search=kimi-k3.1-pro-fast",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode/kimi-k3.1-pro-fast:c6046e4835781b74d547901936d67759f3193bb0c279243586772d0b699afdfb"
+    },
+    {
+      "id": "opencode/glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "modelId": "glm-5.3-fast",
+      "provider": "OpenCode",
+      "url": "https://models.dev/?search=glm-5.3-fast",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode/glm-5.3-fast:795c84b3dac6550bac0e1e45aedbb90ef8e9c29763ec19dc071e95d001445056"
+    },
+    {
+      "id": "nano-gpt/mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "modelId": "mistralai/mistral-5-flash",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=mistralai%2Fmistral-5-flash",
+      "publishedAt": "2026-12-17",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/mistralai/mistral-5-flash:c5376a6c3c34ebe6d710289cbb2c32b9f53c3b6ea88404f63934070210e3cda7"
+    },
+    {
+      "id": "nano-gpt/TEE/kimi-k3.1-pro-uncensored",
+      "name": "Phala: Kimi K3.1 Pro Uncensored",
+      "modelId": "TEE/kimi-k3.1-pro-uncensored",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=TEE%2Fkimi-k3.1-pro-uncensored",
+      "publishedAt": "2026-12-19",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/TEE/kimi-k3.1-pro-uncensored:d2222c7a0585839dccf9eb76e39959e470f719d08924b2ba53f0083740ff63ab"
+    },
+    {
+      "id": "nano-gpt/prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "modelId": "prime-intellect/intellect-4",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=prime-intellect%2Fintellect-4",
+      "publishedAt": "2026-12-18",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-19T12:06:26.830Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/prime-intellect/intellect-4:2c34932b1367535bdaf3eaed693973d5afa203bc047c9757d61e1d8d826ae38c"
+    },
     {
       "id": "allenai/Olmo-Research-Preview-72B-A4B-Base",
       "name": "Olmo-Research-Preview-72B-A4B-Base",
@@ -13932,146 +14072,6 @@
       "observedAt": "2026-12-08T05:01:40.845Z",
       "kind": "new",
       "eventId": "models.dev:opencode/amazon-ergo-1.0:c12f82c62d794f9d09b385931c83dc9a90c0e7d6679bfa5afc96f613cbca3fe2"
-    },
-    {
-      "id": "hyper/glm-5.4",
-      "name": "GLM-5.4",
-      "modelId": "glm-5.4",
-      "provider": "Charm Hyper",
-      "url": "https://models.dev/?search=glm-5.4",
-      "publishedAt": "2026-11-23",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:hyper/glm-5.4:6036bc84e4e4adaf1ca118d0e52adc9fbb8423d88cca2caac1c0160780bb2182"
-    },
-    {
-      "id": "alibaba-cn/qwen3.5-omni-plus",
-      "name": "Qwen3.5 Omni Plus",
-      "modelId": "qwen3.5-omni-plus",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=qwen3.5-omni-plus",
-      "publishedAt": "2026-03-30",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/qwen3.5-omni-plus:e20fc4f07607f8a56aadcc370b6ed34805796402003b370e3c93903751b71eda"
-    },
-    {
-      "id": "alibaba-cn/qwen3.5-omni-flash",
-      "name": "Qwen3.5 Omni Flash",
-      "modelId": "qwen3.5-omni-flash",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=qwen3.5-omni-flash",
-      "publishedAt": "2026-03-30",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/qwen3.5-omni-flash:da412306258853478d0a2c8223f464a199dc0ce2140f2c57f1e0d1ec50e8e6c9"
-    },
-    {
-      "id": "alibaba-cn/vanchin/deepseek-v4-pro",
-      "name": "vanchin/deepseek-v4-pro",
-      "modelId": "vanchin/deepseek-v4-pro",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=vanchin%2Fdeepseek-v4-pro",
-      "publishedAt": "2026-04-24",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/vanchin/deepseek-v4-pro:817830e1cd835d3180b5b62b0025cb446a2f0273a4d01765ed8bd563840c5fc8"
-    },
-    {
-      "id": "alibaba-cn/vanchin/deepseek-v4.1-flash",
-      "name": "vanchin/deepseek-v4.1-flash",
-      "modelId": "vanchin/deepseek-v4.1-flash",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=vanchin%2Fdeepseek-v4.1-flash",
-      "publishedAt": "2026-09-10",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/vanchin/deepseek-v4.1-flash:f17f27baaf0ef83bb37c26425054bc60ead0ccb9d7c46530cafbce1572ecab3a"
-    },
-    {
-      "id": "alibaba-cn/vanchin/deepseek-v4-pro-0813",
-      "name": "vanchin/deepseek-v4-pro-0813",
-      "modelId": "vanchin/deepseek-v4-pro-0813",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=vanchin%2Fdeepseek-v4-pro-0813",
-      "publishedAt": "2026-08-13",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/vanchin/deepseek-v4-pro-0813:a1965f73d7bd025e80b990b77006b84eb424e3d4ed30e89fd1c696a3a0b6fa88"
-    },
-    {
-      "id": "kilo/x-ai/grok-4.20-multi-agent",
-      "name": "SpaceXSI: Grok 4.20 Multi-Agent",
-      "modelId": "x-ai/grok-4.20-multi-agent",
-      "provider": "Kilo Gateway",
-      "url": "https://models.dev/?search=x-ai%2Fgrok-4.20-multi-agent",
-      "publishedAt": "2026-03-09",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "updated",
-      "eventId": "models.dev:kilo/x-ai/grok-4.20-multi-agent:86c5ba811378672a0eafad18048d242521d76ff1752f3c859b3b8c0516c7d02d"
-    },
-    {
-      "id": "kilo/qwen/qwen4-35b-a3b:tee",
-      "name": "Qwen: Qwen4 35B A3B (TEE)",
-      "modelId": "qwen/qwen4-35b-a3b:tee",
-      "provider": "Kilo Gateway",
-      "url": "https://models.dev/?search=qwen%2Fqwen4-35b-a3b%3Atee",
-      "publishedAt": "2026-12-04",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:kilo/qwen/qwen4-35b-a3b:tee:0e5b5cae5556e4ed947f41467be56a1c30b9438b98c6814239874e8aeea4ede2"
-    },
-    {
-      "id": "kilo/thinkingmachines/inkling-2-mini:tee",
-      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-      "modelId": "thinkingmachines/inkling-2-mini:tee",
-      "provider": "Kilo Gateway",
-      "url": "https://models.dev/?search=thinkingmachines%2Finkling-2-mini%3Atee",
-      "publishedAt": "2026-11-20",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "new",
-      "eventId": "models.dev:kilo/thinkingmachines/inkling-2-mini:tee:f16e055f078ce2a1070385f71e3deafbcfc94c848d6b9619624437a8183d0c8e"
-    },
-    {
-      "id": "kilo/radixark/daisyrose-27b",
-      "name": "RadixArk: DaisyRose 27B",
-      "modelId": "radixark/daisyrose-27b",
-      "provider": "Kilo Gateway",
-      "url": "https://models.dev/?search=radixark%2Fdaisyrose-27b",
-      "publishedAt": "2026-11-18",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-08T05:01:40.845Z",
-      "kind": "updated",
-      "eventId": "models.dev:kilo/radixark/daisyrose-27b:da9f850797fc1da4a64000f626e8c0072f73cda487e89eddaea39a630260702f"
     }
   ]
 }
