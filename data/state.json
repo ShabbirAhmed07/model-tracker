@@ -12077,8 +12077,8 @@
         "entrim/deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored": "c1f19e1ae691da61b2a7250c80d468d34ef20326109e3b4eeca67b7082808b76",
         "entrim/deepseek-ai/DeepSeek-V4.1-Flash-1214": "9f7937213b35e378730bec7557eeea12080e57d3523bcbd21653bad340aa2dca"
       },
-      "lastAttempt": "2026-12-19T21:17:34.803Z",
-      "lastSuccess": "2026-12-19T21:17:34.803Z",
+      "lastAttempt": "2026-12-20T00:57:41.948Z",
+      "lastSuccess": "2026-12-20T00:57:41.948Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
@@ -12185,8 +12185,8 @@
         "deepseek-ai/deepseek-coder-33b-instruct": "b2394bf25af53669dcf2fa1814da440fe8e280f55ea5f5be4e12eb030138e67a",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "8bd37aa5fedf86a1055cab5e0eaa2d2b049b57b5cb56d531622e492aaf5e7ed0"
       },
-      "lastAttempt": "2026-12-19T21:17:35.419Z",
-      "lastSuccess": "2026-12-19T21:17:35.419Z",
+      "lastAttempt": "2026-12-20T00:57:42.259Z",
+      "lastSuccess": "2026-12-20T00:57:42.259Z",
       "error": null
     },
     "huggingface:Qwen": {
@@ -12294,8 +12294,8 @@
         "Qwen/Qwen4-35B-A3B-FP8": "326fe2370e726164a15f3e550530a1af4b2f68e5fdcd24d5a546116b4439cd41",
         "Qwen/Qwen4-35B-A3B": "362f4790c78db28d9e54603acf56cf9f34f67292950268e0875f86af77d3fcb9"
       },
-      "lastAttempt": "2026-12-19T21:17:35.537Z",
-      "lastSuccess": "2026-12-19T21:17:35.537Z",
+      "lastAttempt": "2026-12-20T00:57:42.374Z",
+      "lastSuccess": "2026-12-20T00:57:42.374Z",
       "error": null
     },
     "huggingface:meta-llama": {
@@ -12371,8 +12371,8 @@
         "meta-llama/Llama-2-7b-chat": "c7ebf46c390f9d4e3abfbc91bd7f8e8c8eac907109ef98f7eb2534d6a35f0567",
         "meta-llama/Llama-2-7b": "86e1df82c191efebdb09d03b016bffbc348e7bf5cb5fee609d223937e80b464e"
       },
-      "lastAttempt": "2026-12-19T21:17:35.619Z",
-      "lastSuccess": "2026-12-19T21:17:35.619Z",
+      "lastAttempt": "2026-12-20T00:57:42.457Z",
+      "lastSuccess": "2026-12-20T00:57:42.457Z",
       "error": null
     },
     "huggingface:mistralai": {
@@ -12466,8 +12466,8 @@
         "mistralai/NemoChonk-Nano-95B-A7B-Preview": "6e260b148c5da7200016ce0d4bf34c2c94dd22dd156ea360c35c82feb5ba2e83",
         "mistralai/NemoChonk-Flash-422B-A24B-Preview": "ee87ddb3cd46d0696dd33fb71f49deed96966842123f83e06ad1adca5c10e25f"
       },
-      "lastAttempt": "2026-12-19T21:17:35.695Z",
-      "lastSuccess": "2026-12-19T21:17:35.695Z",
+      "lastAttempt": "2026-12-20T00:57:42.536Z",
+      "lastSuccess": "2026-12-20T00:57:42.536Z",
       "error": null
     },
     "huggingface:google": {
@@ -12582,8 +12582,8 @@
         "google/gnm-v4": "3e3d4c2022497c22f3faeb2ceb36086eb2df0692fd1970719b1b5c0fb86ef213",
         "google/embeddinggemma-biomed": "a3ebd5113e93ed61947bd16ef79ef726c818fe040ff0c6b1cf5eac8cd54bf524"
       },
-      "lastAttempt": "2026-12-19T21:17:35.777Z",
-      "lastSuccess": "2026-12-19T21:17:35.777Z",
+      "lastAttempt": "2026-12-20T00:57:42.620Z",
+      "lastSuccess": "2026-12-20T00:57:42.620Z",
       "error": null
     },
     "huggingface:microsoft": {
@@ -12705,8 +12705,8 @@
         "microsoft/moge-3-vitg": "6b22a78fb53aa77cadf2f10fac08ae243fdb927b2f206e70a2dbc6cef9f086f2",
         "microsoft/moge-3-vitl": "e6f50712a05a0116bb36d637aa19af78d4e0106eee48fb37713b30b8ab944c73"
       },
-      "lastAttempt": "2026-12-19T21:17:35.859Z",
-      "lastSuccess": "2026-12-19T21:17:35.859Z",
+      "lastAttempt": "2026-12-20T00:57:42.703Z",
+      "lastSuccess": "2026-12-20T00:57:42.703Z",
       "error": null
     },
     "huggingface:nvidia": {
@@ -12853,8 +12853,8 @@
         "nvidia/DenseReward": "c20d79db30e8119812083047504c0dd34af4713e6028cf880e4e9d629b4fb5f4",
         "nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "43aefbd638f4a870d38039dcf7b2fbe0525f62c4a620ca13c48793ebee433621"
       },
-      "lastAttempt": "2026-12-19T21:17:35.956Z",
-      "lastSuccess": "2026-12-19T21:17:35.956Z",
+      "lastAttempt": "2026-12-20T00:57:42.790Z",
+      "lastSuccess": "2026-12-20T00:57:42.790Z",
       "error": null
     },
     "huggingface:openai": {
@@ -12899,8 +12899,8 @@
         "openai/clip-vit-base-patch32": "95bad2bc71104857d541265fe25126289402b9959c745686224d3f75038e06ba",
         "openai/clip-vit-base-patch16": "ff56f0e0bf4408595e0fb6f59be697315ca766ae09757d19e5e9b59edb3ace97"
       },
-      "lastAttempt": "2026-12-19T21:17:36.045Z",
-      "lastSuccess": "2026-12-19T21:17:36.045Z",
+      "lastAttempt": "2026-12-20T00:57:42.873Z",
+      "lastSuccess": "2026-12-20T00:57:42.873Z",
       "error": null
     },
     "huggingface:allenai": {
@@ -13036,8 +13036,8 @@
         "allenai/SamudrACE2-CM4": "6cee0cf81079a9c8a723d50d3447e01b69c0f198dc654188a3aef0a492b87d0e",
         "allenai/Olmo-Research-Preview-72B-A4B-Base": "3569c59cbf8d74a46b9e6075d467fe08430669fb30579edc4c25c7b7b5eaf61b"
       },
-      "lastAttempt": "2026-12-19T21:17:36.122Z",
-      "lastSuccess": "2026-12-19T21:17:36.122Z",
+      "lastAttempt": "2026-12-20T00:57:42.952Z",
+      "lastSuccess": "2026-12-20T00:57:42.952Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
@@ -13067,8 +13067,8 @@
         "MiniMaxAI/MiniMax-VL-01": "3ab1204ee974808df282a8899aac834a98e62ea8f58c4aefeffb5138de00c2b2",
         "MiniMaxAI/MiniMax-Text-01": "cc43306d91ca2746360ce99ceed49828e8bd57c2d8b939cb7c7928da91c2e014"
       },
-      "lastAttempt": "2026-12-19T21:17:36.204Z",
-      "lastSuccess": "2026-12-19T21:17:36.204Z",
+      "lastAttempt": "2026-12-20T00:57:43.036Z",
+      "lastSuccess": "2026-12-20T00:57:43.036Z",
       "error": null
     },
     "huggingface:moonshotai": {
@@ -13094,8 +13094,8 @@
         "moonshotai/Moonlight-16B-A3B-Instruct": "e28889073bcc17d3cc5ed7ea70ca8a204acba70441f4315738f0cfa1c613d9b2",
         "moonshotai/Moonlight-16B-A3B": "30893c2b3de2873c2e035e641ff1f5bcfd958fc6d975ef5a8178b2704eb0afae"
       },
-      "lastAttempt": "2026-12-19T21:17:36.276Z",
-      "lastSuccess": "2026-12-19T21:17:36.276Z",
+      "lastAttempt": "2026-12-20T00:57:43.107Z",
+      "lastSuccess": "2026-12-20T00:57:43.107Z",
       "error": null
     },
     "huggingface:zai-org": {
@@ -13201,8 +13201,8 @@
         "zai-org/MSAGPT": "bad104486efee2a8e77004e0ea8df46fe85060811ffe034a2c0a48df0a082fae",
         "zai-org/cogvlm2-llama3-chat-19B-tgi": "fcec6f7f858b858387f24914cc8918b230de10b81229cdc8c2f9401752e7c5de"
       },
-      "lastAttempt": "2026-12-19T21:17:36.359Z",
-      "lastSuccess": "2026-12-19T21:17:36.359Z",
+      "lastAttempt": "2026-12-20T00:57:43.198Z",
+      "lastSuccess": "2026-12-20T00:57:43.198Z",
       "error": null
     },
     "huggingface:tencent": {
@@ -13346,8 +13346,8 @@
         "tencent/LIVoice-Simul-4B": "a5087be082ac25b1d251b47921d7cce88a8981d3191ff654430a5d7ca7700b5e",
         "tencent/Qwen4-35B-A3B-DSpine2-b8": "0c7b6ea2f850e948f44967cd5f2419927750fcb3af2b70f3b7e3ee8a78799cfd"
       },
-      "lastAttempt": "2026-12-19T21:17:36.437Z",
-      "lastSuccess": "2026-12-19T21:17:36.437Z",
+      "lastAttempt": "2026-12-20T00:57:43.282Z",
+      "lastSuccess": "2026-12-20T00:57:43.282Z",
       "error": null
     }
   },
