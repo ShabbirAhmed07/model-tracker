@@ -1,78 +1,190 @@
 {
-  "generatedAt": "2026-12-21T05:40:18.765Z",
+  "generatedAt": "2026-12-21T15:20:09.248Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-21T05:40:17.053Z",
-      "lastSuccess": "2026-12-21T05:40:17.053Z",
+      "lastAttempt": "2026-12-21T15:20:07.970Z",
+      "lastSuccess": "2026-12-21T15:20:07.970Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-21T05:40:17.665Z",
-      "lastSuccess": "2026-12-21T05:40:17.665Z",
+      "lastAttempt": "2026-12-21T15:20:08.348Z",
+      "lastSuccess": "2026-12-21T15:20:08.348Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-21T05:40:17.799Z",
-      "lastSuccess": "2026-12-21T05:40:17.799Z",
+      "lastAttempt": "2026-12-21T15:20:08.507Z",
+      "lastSuccess": "2026-12-21T15:20:08.507Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-21T05:40:17.882Z",
-      "lastSuccess": "2026-12-21T05:40:17.882Z",
+      "lastAttempt": "2026-12-21T15:20:08.569Z",
+      "lastSuccess": "2026-12-21T15:20:08.569Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-21T05:40:17.961Z",
-      "lastSuccess": "2026-12-21T05:40:17.961Z",
+      "lastAttempt": "2026-12-21T15:20:08.629Z",
+      "lastSuccess": "2026-12-21T15:20:08.629Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-21T05:40:18.043Z",
-      "lastSuccess": "2026-12-21T05:40:18.043Z",
+      "lastAttempt": "2026-12-21T15:20:08.690Z",
+      "lastSuccess": "2026-12-21T15:20:08.690Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-21T05:40:18.135Z",
-      "lastSuccess": "2026-12-21T05:40:18.135Z",
+      "lastAttempt": "2026-12-21T15:20:08.754Z",
+      "lastSuccess": "2026-12-21T15:20:08.754Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-21T05:40:18.216Z",
-      "lastSuccess": "2026-12-21T05:40:18.216Z",
+      "lastAttempt": "2026-12-21T15:20:08.822Z",
+      "lastSuccess": "2026-12-21T15:20:08.822Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-21T05:40:18.299Z",
-      "lastSuccess": "2026-12-21T05:40:18.299Z",
+      "lastAttempt": "2026-12-21T15:20:08.886Z",
+      "lastSuccess": "2026-12-21T15:20:08.886Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-21T05:40:18.375Z",
-      "lastSuccess": "2026-12-21T05:40:18.375Z",
+      "lastAttempt": "2026-12-21T15:20:08.943Z",
+      "lastSuccess": "2026-12-21T15:20:08.943Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-21T05:40:18.458Z",
-      "lastSuccess": "2026-12-21T05:40:18.458Z",
+      "lastAttempt": "2026-12-21T15:20:09.009Z",
+      "lastSuccess": "2026-12-21T15:20:09.009Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-21T05:40:18.531Z",
-      "lastSuccess": "2026-12-21T05:40:18.531Z",
+      "lastAttempt": "2026-12-21T15:20:09.066Z",
+      "lastSuccess": "2026-12-21T15:20:09.066Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-21T05:40:18.603Z",
-      "lastSuccess": "2026-12-21T05:40:18.603Z",
+      "lastAttempt": "2026-12-21T15:20:09.118Z",
+      "lastSuccess": "2026-12-21T15:20:09.118Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-21T05:40:18.682Z",
-      "lastSuccess": "2026-12-21T05:40:18.682Z",
+      "lastAttempt": "2026-12-21T15:20:09.183Z",
+      "lastSuccess": "2026-12-21T15:20:09.183Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "kilo/z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "modelId": "z-ai/glm-5.3:tee",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=z-ai%2Fglm-5.3%3Atee",
+      "publishedAt": "2026-08-14",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/z-ai/glm-5.3:tee:55963b78bc219318a9559e7a42b6a12eb1e394721becda9523b2d636696109f5"
+    },
+    {
+      "id": "kilo/~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "modelId": "~z-ai/glm-latest:tee",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=~z-ai%2Fglm-latest%3Atee",
+      "publishedAt": "2026-08-19",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/~z-ai/glm-latest:tee:8f76303ee0ce946e06637a4cb0d2542c3cf894337c7923d77f138afed6899722"
+    },
+    {
+      "id": "kilo/thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "modelId": "thinkingmachines/inkling-2-small:tee",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=thinkingmachines%2Finkling-2-small%3Atee",
+      "publishedAt": "2026-11-05",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/thinkingmachines/inkling-2-small:tee:6584854d416ea293dde7acfdfcb6cf2b6cbb67e1336827d78b8b8cbed3b7d081"
+    },
+    {
+      "id": "kilo/deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v4.1-flash-1214",
+      "publishedAt": "2026-12-14",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/deepseek/deepseek-v4.1-flash-1214:97f09e6efc13c717c68ade73717b5bf9fe9e5a8f2cf1690465dea1bc9bb7ff72"
+    },
+    {
+      "id": "openrouter/z-ai/glm-5.3:tee",
+      "name": "GLM 5.3 (TEE)",
+      "modelId": "z-ai/glm-5.3:tee",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=z-ai%2Fglm-5.3%3Atee",
+      "publishedAt": "2026-08-14",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/z-ai/glm-5.3:tee:4d419868b62232275739bc0e92c0dbb5ae18d555e6d7c11a57f9d3ab5877a7f1"
+    },
+    {
+      "id": "openrouter/~z-ai/glm-latest:tee",
+      "name": "GLM Latest (TEE)",
+      "modelId": "~z-ai/glm-latest:tee",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=~z-ai%2Fglm-latest%3Atee",
+      "publishedAt": "2026-08-19",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/~z-ai/glm-latest:tee:bae96016da662894debb80e915fc8061b5b761e1a2d5199f638551b3e9de6015"
+    },
+    {
+      "id": "openrouter/thinkingmachines/inkling-2-small:tee",
+      "name": "Inkling 2 Small (TEE)",
+      "modelId": "thinkingmachines/inkling-2-small:tee",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=thinkingmachines%2Finkling-2-small%3Atee",
+      "publishedAt": "2026-11-05",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/thinkingmachines/inkling-2-small:tee:908e0d71ebeecbcd8cb98f4359e115ef74c33d88d16d0257934ed155dacd22ba"
+    },
+    {
+      "id": "edenai/~deepseek-v4-flash-latest",
+      "name": "DeepSeek V4 Flash Latest (DeepSeek V4.1 Flash)",
+      "modelId": "~deepseek-v4-flash-latest",
+      "provider": "Eden AI",
+      "url": "https://models.dev/?search=~deepseek-v4-flash-latest",
+      "publishedAt": "2026-09-10",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-21T15:20:07.970Z",
+      "kind": "updated",
+      "eventId": "models.dev:edenai/~deepseek-v4-flash-latest:39dd0d7cde00b84d75fe82a8c36e350150875dcc1e59d30e97e3a095698f17a2"
+    },
     {
       "id": "trustedrouter/tngtech/deepseek-r1t2-chimera",
       "name": "DeepSeek R1T2 Chimera",
@@ -13960,118 +14072,6 @@
       "observedAt": "2026-12-11T05:52:29.876Z",
       "kind": "updated",
       "eventId": "models.dev:novita-ai/zai-org/glm-5.2:9345674e4da5ff787d02241495343aaec191ec8935d7637a545827ff43270932"
-    },
-    {
-      "id": "alibaba-cn/glm-5.2",
-      "name": "GLM-5.2",
-      "modelId": "glm-5.2",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=glm-5.2",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:alibaba-cn/glm-5.2:54a92e394cb9880a1b688ffbae8ff6872f2b898b2e7e9371cb680902dcbfa679"
-    },
-    {
-      "id": "alibaba-cn/antdigital/ling-3.2-air",
-      "name": "Ling 3.2 Air",
-      "modelId": "antdigital/ling-3.2-air",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=antdigital%2Fling-3.2-air",
-      "publishedAt": "2026-11-24",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/antdigital/ling-3.2-air:911bbb41c7a44adf5050b5a40307452353a11f70c51a4553dc79d5b997e0e996"
-    },
-    {
-      "id": "above/glm-5.2",
-      "name": "GLM 5.2",
-      "modelId": "glm-5.2",
-      "provider": "above.dev",
-      "url": "https://models.dev/?search=glm-5.2",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:above/glm-5.2:9b861c36691a2f8b1388e3ad87cd531abe853f381a8234c24390f28e3d9645c0"
-    },
-    {
-      "id": "above/glm-5.2-fast",
-      "name": "GLM 5.2 Fast",
-      "modelId": "glm-5.2-fast",
-      "provider": "above.dev",
-      "url": "https://models.dev/?search=glm-5.2-fast",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:above/glm-5.2-fast:4fddbc7f9e31c872c4c281ea5c75eb3ee3689d69a6b42a4bf58e27810ec451ae"
-    },
-    {
-      "id": "alibaba/glm-5.2",
-      "name": "GLM-5.2",
-      "modelId": "glm-5.2",
-      "provider": "Alibaba",
-      "url": "https://models.dev/?search=glm-5.2",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:alibaba/glm-5.2:57c59103c78263fee540d201e017f9b549f1c7067c2dd8939c0e2989caaea478"
-    },
-    {
-      "id": "alibaba/ZHIPU/GLM-5.2",
-      "name": "GLM-5.2",
-      "modelId": "ZHIPU/GLM-5.2",
-      "provider": "Alibaba",
-      "url": "https://models.dev/?search=ZHIPU%2FGLM-5.2",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:alibaba/ZHIPU/GLM-5.2:9c7b44623c1c4fc321a8594a9e45369ae51de800dc4f55836061c0a35489e785"
-    },
-    {
-      "id": "edenai/glm-5-turbo",
-      "name": "GLM-5-Turbo",
-      "modelId": "glm-5-turbo",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=glm-5-turbo",
-      "publishedAt": "2026-03-15",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:edenai/glm-5-turbo:296060e8aee9bf838bc72f60b3f7d658579333eeb30180445370f6b33bf73776"
-    },
-    {
-      "id": "edenai/glm-5.2",
-      "name": "GLM-5.2",
-      "modelId": "glm-5.2",
-      "provider": "Eden AI",
-      "url": "https://models.dev/?search=glm-5.2",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-11T05:52:29.876Z",
-      "kind": "updated",
-      "eventId": "models.dev:edenai/glm-5.2:ca2e54c9f42db3f80bb3f9331ebe837cd46356a8f53272268c0169cf68ec531c"
     }
   ]
 }
