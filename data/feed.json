@@ -1,78 +1,176 @@
 {
-  "generatedAt": "2026-12-23T18:59:23.686Z",
+  "generatedAt": "2026-12-24T00:21:16.057Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-23T18:59:22.065Z",
-      "lastSuccess": "2026-12-23T18:59:22.065Z",
+      "lastAttempt": "2026-12-24T00:21:14.568Z",
+      "lastSuccess": "2026-12-24T00:21:14.568Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-23T18:59:22.585Z",
-      "lastSuccess": "2026-12-23T18:59:22.585Z",
+      "lastAttempt": "2026-12-24T00:21:15.178Z",
+      "lastSuccess": "2026-12-24T00:21:15.178Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-23T18:59:22.696Z",
-      "lastSuccess": "2026-12-23T18:59:22.696Z",
+      "lastAttempt": "2026-12-24T00:21:15.311Z",
+      "lastSuccess": "2026-12-24T00:21:15.311Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-23T18:59:22.781Z",
-      "lastSuccess": "2026-12-23T18:59:22.781Z",
+      "lastAttempt": "2026-12-24T00:21:15.371Z",
+      "lastSuccess": "2026-12-24T00:21:15.371Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-23T18:59:22.857Z",
-      "lastSuccess": "2026-12-23T18:59:22.857Z",
+      "lastAttempt": "2026-12-24T00:21:15.425Z",
+      "lastSuccess": "2026-12-24T00:21:15.425Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-23T18:59:22.951Z",
-      "lastSuccess": "2026-12-23T18:59:22.951Z",
+      "lastAttempt": "2026-12-24T00:21:15.490Z",
+      "lastSuccess": "2026-12-24T00:21:15.490Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-23T18:59:23.051Z",
-      "lastSuccess": "2026-12-23T18:59:23.051Z",
+      "lastAttempt": "2026-12-24T00:21:15.550Z",
+      "lastSuccess": "2026-12-24T00:21:15.550Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-23T18:59:23.132Z",
-      "lastSuccess": "2026-12-23T18:59:23.132Z",
+      "lastAttempt": "2026-12-24T00:21:15.613Z",
+      "lastSuccess": "2026-12-24T00:21:15.613Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-23T18:59:23.217Z",
-      "lastSuccess": "2026-12-23T18:59:23.217Z",
+      "lastAttempt": "2026-12-24T00:21:15.674Z",
+      "lastSuccess": "2026-12-24T00:21:15.674Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-23T18:59:23.289Z",
-      "lastSuccess": "2026-12-23T18:59:23.289Z",
+      "lastAttempt": "2026-12-24T00:21:15.732Z",
+      "lastSuccess": "2026-12-24T00:21:15.732Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-23T18:59:23.370Z",
-      "lastSuccess": "2026-12-23T18:59:23.370Z",
+      "lastAttempt": "2026-12-24T00:21:15.792Z",
+      "lastSuccess": "2026-12-24T00:21:15.792Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-23T18:59:23.442Z",
-      "lastSuccess": "2026-12-23T18:59:23.442Z",
+      "lastAttempt": "2026-12-24T00:21:15.842Z",
+      "lastSuccess": "2026-12-24T00:21:15.842Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-23T18:59:23.517Z",
-      "lastSuccess": "2026-12-23T18:59:23.517Z",
+      "lastAttempt": "2026-12-24T00:21:15.892Z",
+      "lastSuccess": "2026-12-24T00:21:15.892Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-23T18:59:23.604Z",
-      "lastSuccess": "2026-12-23T18:59:23.604Z",
+      "lastAttempt": "2026-12-24T00:21:15.961Z",
+      "lastSuccess": "2026-12-24T00:21:15.961Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "opencode-go/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "modelId": "subq-savant-1.5",
+      "provider": "OpenCode Go",
+      "url": "https://models.dev/?search=subq-savant-1.5",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode-go/subq-savant-1.5:5c173a0ae5a3e41f982299ab77b4c931853590abb24d6470d642c404ddf2ce83"
+    },
+    {
+      "id": "opencode-go/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "modelId": "subq-savant-1.4",
+      "provider": "OpenCode Go",
+      "url": "https://models.dev/?search=subq-savant-1.4",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode-go/subq-savant-1.4:7c5a33fcb9921c7acfcc4024f26e7d6b2882996bae0592e4b8a35f3d07179655"
+    },
+    {
+      "id": "302ai/claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "modelId": "claude-sonnet-5-6",
+      "provider": "302.AI",
+      "url": "https://models.dev/?search=claude-sonnet-5-6",
+      "publishedAt": "2026-12-21",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:302ai/claude-sonnet-5-6:a0ebb0e79867e267c34a69e2b6e5d3cd0f164b61e66ddd2f02352b8e0ba1f5be"
+    },
+    {
+      "id": "302ai/claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "modelId": "claude-opus-5-6",
+      "provider": "302.AI",
+      "url": "https://models.dev/?search=claude-opus-5-6",
+      "publishedAt": "2026-12-21",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:302ai/claude-opus-5-6:20850f6f652c7c6846c53e6dcbe0a0256fd79d9511838c29404c4b014c268542"
+    },
+    {
+      "id": "302ai/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "modelId": "deepseek-v4.1-flash-1214",
+      "provider": "302.AI",
+      "url": "https://models.dev/?search=deepseek-v4.1-flash-1214",
+      "publishedAt": "2026-12-14",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:302ai/deepseek-v4.1-flash-1214:40db47cd4d2d4db5e8a58382d1dec8e567e432b38b2e4181c562190aa773829f"
+    },
+    {
+      "id": "aixy/anthropic/claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "modelId": "anthropic/claude-fable-5-2",
+      "provider": "Aixy",
+      "url": "https://models.dev/?search=anthropic%2Fclaude-fable-5-2",
+      "publishedAt": "2026-11-09",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:aixy/anthropic/claude-fable-5-2:c4d893d1d03d09bd5161af6857eec02bbbf5d829b3d8a8d9afc3fe91d903548b"
+    },
+    {
+      "id": "aihubmix/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "modelId": "gpt-6.3-astra",
+      "provider": "AIHubMix",
+      "url": "https://models.dev/?search=gpt-6.3-astra",
+      "publishedAt": "2026-12-11",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-24T00:21:14.568Z",
+      "kind": "new",
+      "eventId": "models.dev:aihubmix/gpt-6.3-astra:33aa30bf91522114588b3830241e8c5806a82459b95afa28832772c598d448c7"
+    },
     {
       "id": "zai-org/GLM-5.4-BF16",
       "name": "GLM-5.4-BF16",
@@ -13974,104 +14072,6 @@
       "observedAt": "2026-12-16T05:56:49.186Z",
       "kind": "new",
       "eventId": "models.dev:hyper/deepseek-v4.1-flash-1214:9a86810e900c6131635d35cde336a4716e07593f632468672db15ac618914dcd"
-    },
-    {
-      "id": "arcee/moonshotai/kimi-k3.1-pro",
-      "name": "Kimi K3.1 Pro",
-      "modelId": "moonshotai/kimi-k3.1-pro",
-      "provider": "Arcee",
-      "url": "https://models.dev/?search=moonshotai%2Fkimi-k3.1-pro",
-      "publishedAt": "2026-10-23",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:arcee/moonshotai/kimi-k3.1-pro:76749585c2f00dbc7a82dee38889983e4f29d0f81a841883fe021e2a28cac3bd"
-    },
-    {
-      "id": "alibaba-cn/glm-5.2-fast-preview",
-      "name": "GLM-5.2 Fast Preview",
-      "modelId": "glm-5.2-fast-preview",
-      "provider": "Alibaba (China)",
-      "url": "https://models.dev/?search=glm-5.2-fast-preview",
-      "publishedAt": "2026-06-16",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:alibaba-cn/glm-5.2-fast-preview:3eb9d25a4e7b0665e088dbc1ba5721c74a746a8ca07473db6550a9d5eb0fc1ae"
-    },
-    {
-      "id": "azure/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek-V4.1-Flash-1017",
-      "modelId": "deepseek-v4.1-flash-1017",
-      "provider": "Azure",
-      "url": "https://models.dev/?search=deepseek-v4.1-flash-1017",
-      "publishedAt": "2026-10-17",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:azure/deepseek-v4.1-flash-1017:f68e0a01123d1538e7358018dbd9859fbcc4ed6c7ae7b461db595f6f68eb2dab"
-    },
-    {
-      "id": "azure/grok-4.3",
-      "name": "Grok 4.3",
-      "modelId": "grok-4.3",
-      "provider": "Azure",
-      "url": "https://models.dev/?search=grok-4.3",
-      "publishedAt": "2026-04-17",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:azure/grok-4.3:26f582fb6362e2d83e8662d7e05d6206363534b6f58ca6d5a7765ed17b7ae68b"
-    },
-    {
-      "id": "azure/deepseek-v4-flash-0731",
-      "name": "DeepSeek-V4-Flash-0731",
-      "modelId": "deepseek-v4-flash-0731",
-      "provider": "Azure",
-      "url": "https://models.dev/?search=deepseek-v4-flash-0731",
-      "publishedAt": "2026-07-31",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:azure/deepseek-v4-flash-0731:fed87bc81826828cedfe633b9f438ec987c5f0da8575fee05da8d1d648a86b45"
-    },
-    {
-      "id": "azure/mistral-large-4-latest",
-      "name": "Mistral Large 4 (latest)",
-      "modelId": "mistral-large-4-latest",
-      "provider": "Azure",
-      "url": "https://models.dev/?search=mistral-large-4-latest",
-      "publishedAt": "2026-10-05",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:azure/mistral-large-4-latest:7979215a671166e19c51a3aeb0048d5e593c6b382dd25e4bdbc75d9b82a7fc77"
-    },
-    {
-      "id": "azure/mistral-medium-3-5",
-      "name": "Mistral Medium 3.5",
-      "modelId": "mistral-medium-3-5",
-      "provider": "Azure",
-      "url": "https://models.dev/?search=mistral-medium-3-5",
-      "publishedAt": "2026-04-28",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T05:56:49.186Z",
-      "kind": "new",
-      "eventId": "models.dev:azure/mistral-medium-3-5:e790ee67a785cc0595eadea2ffa70f8ff25f0861c9e4c67170df1078913d7475"
     }
   ]
 }
