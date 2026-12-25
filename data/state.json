@@ -12617,10 +12617,20 @@
         "aihubmix/claude-opus-5-6": "7c2c999fc8d78cc1524a32157117039c9d66a9d18bf0714c65766405d1d5b42d",
         "aihubmix/claude-sonnet-5-6": "c0c9515152deed314d624bbc005890ee0660decda139e00d3e050c32e7d63f07",
         "deepinfra/tencent/Hy4.1-flash": "4ebb0904beb801c4ba6e20111da344c170f867e8bd85638ab13d1981ccade0ac",
-        "databricks/system.ai.gemini-helium": "d012210ac62b25f4f8e620eb4a5cdc7a72e82cbf17207cf3c0eb7aec3855a330"
+        "databricks/system.ai.gemini-helium": "d012210ac62b25f4f8e620eb4a5cdc7a72e82cbf17207cf3c0eb7aec3855a330",
+        "morph/morph-glm54": "b65d897c6a08f91b368c66bfa82489e845ec6132e81e5550de4a282597c3b56c",
+        "fireworks-ai/accounts/fireworks/models/glm-5p4": "84efbe57b54fd7e48d26264e43e5f54e75e686416f07bfdf6e86f0c45bd5f552",
+        "wafer.ai/Qwen4-35B-A3B": "54ba1210a939cc3f316cd300d09cca6c1f6de4a5dea00412efa49c58325d0991",
+        "wafer.ai/GLM-5.4": "8f06c2a31e2f324e16f5d8738b39d8907250db80f1e75446ce12310e57ee966b",
+        "kenari/hy4-1-flash": "95f6d1b87c722517b251be6079954a04c65465cdde95c6e78c706f91b549adbf",
+        "nano-gpt/tencent/hy4.1-flash": "dac97f9dd4eabc60e0c161ec6f5f5120b73c0bfa09b1eb748b959208f88abec2",
+        "nano-gpt/z-ai/glm-5.4-abliterated": "55dabf90e02087b89e7e03a60ef70392a0d189238a445c1bade2f0e6fc38e918",
+        "trustedrouter/tencent/hy4.1-flash": "474c9fbd534695c28259801eca97eab9d01b5ad1a7060009955c3e07499680bf",
+        "opencode/subq-savant-1.4": "26e16161440998dddcbe11faeff2eb375a78106eeb37923b2a1cef30e8658c43",
+        "opencode/subq-savant-1.5": "d909b10c4d0355d97d8ab1f9e7a59c46e0cb22f870a56d6f9ab5c3d39809448f"
       },
-      "lastAttempt": "2026-12-24T22:54:21.623Z",
-      "lastSuccess": "2026-12-24T22:54:21.623Z",
+      "lastAttempt": "2026-12-25T05:59:17.798Z",
+      "lastSuccess": "2026-12-25T05:59:17.798Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
@@ -12727,8 +12737,8 @@
         "deepseek-ai/deepseek-coder-33b-instruct": "b2394bf25af53669dcf2fa1814da440fe8e280f55ea5f5be4e12eb030138e67a",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "8bd37aa5fedf86a1055cab5e0eaa2d2b049b57b5cb56d531622e492aaf5e7ed0"
       },
-      "lastAttempt": "2026-12-24T22:54:22.060Z",
-      "lastSuccess": "2026-12-24T22:54:22.060Z",
+      "lastAttempt": "2026-12-25T05:59:18.161Z",
+      "lastSuccess": "2026-12-25T05:59:18.161Z",
       "error": null
     },
     "huggingface:Qwen": {
@@ -12836,8 +12846,8 @@
         "Qwen/Qwen4-35B-A3B-FP8": "326fe2370e726164a15f3e550530a1af4b2f68e5fdcd24d5a546116b4439cd41",
         "Qwen/Qwen4-35B-A3B": "362f4790c78db28d9e54603acf56cf9f34f67292950268e0875f86af77d3fcb9"
       },
-      "lastAttempt": "2026-12-24T22:54:22.161Z",
-      "lastSuccess": "2026-12-24T22:54:22.161Z",
+      "lastAttempt": "2026-12-25T05:59:18.343Z",
+      "lastSuccess": "2026-12-25T05:59:18.343Z",
       "error": null
     },
     "huggingface:meta-llama": {
@@ -12913,8 +12923,8 @@
         "meta-llama/Llama-2-7b-chat": "c7ebf46c390f9d4e3abfbc91bd7f8e8c8eac907109ef98f7eb2534d6a35f0567",
         "meta-llama/Llama-2-7b": "86e1df82c191efebdb09d03b016bffbc348e7bf5cb5fee609d223937e80b464e"
       },
-      "lastAttempt": "2026-12-24T22:54:22.242Z",
-      "lastSuccess": "2026-12-24T22:54:22.242Z",
+      "lastAttempt": "2026-12-25T05:59:18.438Z",
+      "lastSuccess": "2026-12-25T05:59:18.438Z",
       "error": null
     },
     "huggingface:mistralai": {
@@ -13008,8 +13018,8 @@
         "mistralai/NemoChonk-Nano-95B-A7B-Preview": "6e260b148c5da7200016ce0d4bf34c2c94dd22dd156ea360c35c82feb5ba2e83",
         "mistralai/NemoChonk-Flash-422B-A24B-Preview": "ee87ddb3cd46d0696dd33fb71f49deed96966842123f83e06ad1adca5c10e25f"
       },
-      "lastAttempt": "2026-12-24T22:54:22.319Z",
-      "lastSuccess": "2026-12-24T22:54:22.319Z",
+      "lastAttempt": "2026-12-25T05:59:18.539Z",
+      "lastSuccess": "2026-12-25T05:59:18.539Z",
       "error": null
     },
     "huggingface:google": {
@@ -13124,8 +13134,8 @@
         "google/gnm-v4": "3e3d4c2022497c22f3faeb2ceb36086eb2df0692fd1970719b1b5c0fb86ef213",
         "google/embeddinggemma-biomed": "a3ebd5113e93ed61947bd16ef79ef726c818fe040ff0c6b1cf5eac8cd54bf524"
       },
-      "lastAttempt": "2026-12-24T22:54:22.405Z",
-      "lastSuccess": "2026-12-24T22:54:22.405Z",
+      "lastAttempt": "2026-12-25T05:59:18.642Z",
+      "lastSuccess": "2026-12-25T05:59:18.642Z",
       "error": null
     },
     "huggingface:microsoft": {
@@ -13247,8 +13257,8 @@
         "microsoft/moge-3-vitg": "6b22a78fb53aa77cadf2f10fac08ae243fdb927b2f206e70a2dbc6cef9f086f2",
         "microsoft/moge-3-vitl": "e6f50712a05a0116bb36d637aa19af78d4e0106eee48fb37713b30b8ab944c73"
       },
-      "lastAttempt": "2026-12-24T22:54:22.490Z",
-      "lastSuccess": "2026-12-24T22:54:22.490Z",
+      "lastAttempt": "2026-12-25T05:59:18.745Z",
+      "lastSuccess": "2026-12-25T05:59:18.745Z",
       "error": null
     },
     "huggingface:nvidia": {
@@ -13401,8 +13411,8 @@
         "nvidia/FoundationFlow": "175843118122184e9c537ba7219bb0309be7dd4cb692d09614dec6b46b2e0b01",
         "nvidia/ADEPT": "b379da0d28f3a70d16e557c4464d58f09c0464f6a7d427ad72beadd73166361d"
       },
-      "lastAttempt": "2026-12-24T22:54:22.571Z",
-      "lastSuccess": "2026-12-24T22:54:22.571Z",
+      "lastAttempt": "2026-12-25T05:59:18.852Z",
+      "lastSuccess": "2026-12-25T05:59:18.852Z",
       "error": null
     },
     "huggingface:openai": {
@@ -13447,8 +13457,8 @@
         "openai/clip-vit-base-patch32": "95bad2bc71104857d541265fe25126289402b9959c745686224d3f75038e06ba",
         "openai/clip-vit-base-patch16": "ff56f0e0bf4408595e0fb6f59be697315ca766ae09757d19e5e9b59edb3ace97"
       },
-      "lastAttempt": "2026-12-24T22:54:22.658Z",
-      "lastSuccess": "2026-12-24T22:54:22.658Z",
+      "lastAttempt": "2026-12-25T05:59:18.956Z",
+      "lastSuccess": "2026-12-25T05:59:18.956Z",
       "error": null
     },
     "huggingface:allenai": {
@@ -13584,8 +13594,8 @@
         "allenai/SamudrACE2-CM4": "6cee0cf81079a9c8a723d50d3447e01b69c0f198dc654188a3aef0a492b87d0e",
         "allenai/Olmo-Research-Preview-72B-A4B-Base": "3569c59cbf8d74a46b9e6075d467fe08430669fb30579edc4c25c7b7b5eaf61b"
       },
-      "lastAttempt": "2026-12-24T22:54:22.734Z",
-      "lastSuccess": "2026-12-24T22:54:22.734Z",
+      "lastAttempt": "2026-12-25T05:59:19.050Z",
+      "lastSuccess": "2026-12-25T05:59:19.050Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
@@ -13615,8 +13625,8 @@
         "MiniMaxAI/MiniMax-VL-01": "3ab1204ee974808df282a8899aac834a98e62ea8f58c4aefeffb5138de00c2b2",
         "MiniMaxAI/MiniMax-Text-01": "cc43306d91ca2746360ce99ceed49828e8bd57c2d8b939cb7c7928da91c2e014"
       },
-      "lastAttempt": "2026-12-24T22:54:22.931Z",
-      "lastSuccess": "2026-12-24T22:54:22.931Z",
+      "lastAttempt": "2026-12-25T05:59:19.152Z",
+      "lastSuccess": "2026-12-25T05:59:19.152Z",
       "error": null
     },
     "huggingface:moonshotai": {
@@ -13642,8 +13652,8 @@
         "moonshotai/Moonlight-16B-A3B-Instruct": "e28889073bcc17d3cc5ed7ea70ca8a204acba70441f4315738f0cfa1c613d9b2",
         "moonshotai/Moonlight-16B-A3B": "30893c2b3de2873c2e035e641ff1f5bcfd958fc6d975ef5a8178b2704eb0afae"
       },
-      "lastAttempt": "2026-12-24T22:54:23.008Z",
-      "lastSuccess": "2026-12-24T22:54:23.008Z",
+      "lastAttempt": "2026-12-25T05:59:19.242Z",
+      "lastSuccess": "2026-12-25T05:59:19.242Z",
       "error": null
     },
     "huggingface:zai-org": {
@@ -13752,8 +13762,8 @@
         "zai-org/GLM-5.4": "4a88d48c71712cd3dfa69d05141ca9340c268d2c665d1b137c58859f7713f1d6",
         "zai-org/GLM-5.4-FP8": "64ee6073b3a95e0a8b9e4c615984085c4443045211f1395ce557688350afe799"
       },
-      "lastAttempt": "2026-12-24T22:54:23.079Z",
-      "lastSuccess": "2026-12-24T22:54:23.079Z",
+      "lastAttempt": "2026-12-25T05:59:19.330Z",
+      "lastSuccess": "2026-12-25T05:59:19.330Z",
       "error": null
     },
     "huggingface:tencent": {
@@ -13899,12 +13909,152 @@
         "tencent/Hy4.1-flash-INT4": "e104ef366442abcc2bc5fcbf2289b6252a6a106bcad3d2f41681e08f8775497d",
         "tencent/Hy4.1-flash": "7e880156593b69121a6854c2fa1e0a39ae7d5b3bec829221f9e36d126c5e58ca"
       },
-      "lastAttempt": "2026-12-24T22:54:23.162Z",
-      "lastSuccess": "2026-12-24T22:54:23.162Z",
+      "lastAttempt": "2026-12-25T05:59:19.431Z",
+      "lastSuccess": "2026-12-25T05:59:19.431Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "morph/morph-glm54",
+      "name": "GLM-5.4",
+      "modelId": "morph-glm54",
+      "provider": "Morph",
+      "url": "https://models.dev/?search=morph-glm54",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:morph/morph-glm54:b65d897c6a08f91b368c66bfa82489e845ec6132e81e5550de4a282597c3b56c"
+    },
+    {
+      "id": "fireworks-ai/accounts/fireworks/models/glm-5p4",
+      "name": "GLM-5.4",
+      "modelId": "accounts/fireworks/models/glm-5p4",
+      "provider": "Fireworks AI",
+      "url": "https://models.dev/?search=accounts%2Ffireworks%2Fmodels%2Fglm-5p4",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:fireworks-ai/accounts/fireworks/models/glm-5p4:84efbe57b54fd7e48d26264e43e5f54e75e686416f07bfdf6e86f0c45bd5f552"
+    },
+    {
+      "id": "wafer.ai/Qwen4-35B-A3B",
+      "name": "Qwen4 35B-A3B",
+      "modelId": "Qwen4-35B-A3B",
+      "provider": "Wafer",
+      "url": "https://models.dev/?search=Qwen4-35B-A3B",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:wafer.ai/Qwen4-35B-A3B:54ba1210a939cc3f316cd300d09cca6c1f6de4a5dea00412efa49c58325d0991"
+    },
+    {
+      "id": "wafer.ai/GLM-5.4",
+      "name": "GLM-5.4",
+      "modelId": "GLM-5.4",
+      "provider": "Wafer",
+      "url": "https://models.dev/?search=GLM-5.4",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:wafer.ai/GLM-5.4:8f06c2a31e2f324e16f5d8738b39d8907250db80f1e75446ce12310e57ee966b"
+    },
+    {
+      "id": "kenari/hy4-1-flash",
+      "name": "Hy4.1 flash",
+      "modelId": "hy4-1-flash",
+      "provider": "Kenari",
+      "url": "https://models.dev/?search=hy4-1-flash",
+      "publishedAt": "2026-12-24",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:kenari/hy4-1-flash:95f6d1b87c722517b251be6079954a04c65465cdde95c6e78c706f91b549adbf"
+    },
+    {
+      "id": "nano-gpt/tencent/hy4.1-flash",
+      "name": "Tencent Hy4.1 Flash",
+      "modelId": "tencent/hy4.1-flash",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=tencent%2Fhy4.1-flash",
+      "publishedAt": "2026-12-24",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/tencent/hy4.1-flash:dac97f9dd4eabc60e0c161ec6f5f5120b73c0bfa09b1eb748b959208f88abec2"
+    },
+    {
+      "id": "nano-gpt/z-ai/glm-5.4-abliterated",
+      "name": "GLM 5.4 Abliterated",
+      "modelId": "z-ai/glm-5.4-abliterated",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=z-ai%2Fglm-5.4-abliterated",
+      "publishedAt": "2026-12-24",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/z-ai/glm-5.4-abliterated:55dabf90e02087b89e7e03a60ef70392a0d189238a445c1bade2f0e6fc38e918"
+    },
+    {
+      "id": "trustedrouter/tencent/hy4.1-flash",
+      "name": "Hy4.1 flash",
+      "modelId": "tencent/hy4.1-flash",
+      "provider": "TrustedRouter",
+      "url": "https://models.dev/?search=tencent%2Fhy4.1-flash",
+      "publishedAt": "2026-12-24",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:trustedrouter/tencent/hy4.1-flash:474c9fbd534695c28259801eca97eab9d01b5ad1a7060009955c3e07499680bf"
+    },
+    {
+      "id": "opencode/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "modelId": "subq-savant-1.4",
+      "provider": "OpenCode",
+      "url": "https://models.dev/?search=subq-savant-1.4",
+      "publishedAt": "2026-12-25",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode/subq-savant-1.4:26e16161440998dddcbe11faeff2eb375a78106eeb37923b2a1cef30e8658c43"
+    },
+    {
+      "id": "opencode/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "modelId": "subq-savant-1.5",
+      "provider": "OpenCode",
+      "url": "https://models.dev/?search=subq-savant-1.5",
+      "publishedAt": "2026-12-25",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-25T05:59:17.798Z",
+      "kind": "new",
+      "eventId": "models.dev:opencode/subq-savant-1.5:d909b10c4d0355d97d8ab1f9e7a59c46e0cb22f870a56d6f9ab5c3d39809448f"
+    },
     {
       "id": "stepfun-ai/deepseek-v4.1-flash",
       "name": "DeepSeek V4.1 Flash",
@@ -27764,146 +27914,6 @@
       "observedAt": "2026-12-17T00:04:58.503Z",
       "kind": "new",
       "eventId": "models.dev:aixy/gemini/gemini-4-neon:307ba1b3a038f13d20f4a0806184b9586c71a4deb947a13701ddcb46577617e0"
-    },
-    {
-      "id": "allenai/molmoweb2_2B_stage2",
-      "name": "molmoweb2_2B_stage2",
-      "modelId": "allenai/molmoweb2_2B_stage2",
-      "provider": "allenai",
-      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
-      "publishedAt": "2026-12-12T00:07:25.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:allenai",
-      "observedAt": "2026-12-16T17:14:14.000Z",
-      "kind": "new",
-      "eventId": "huggingface:allenai:allenai/molmoweb2_2B_stage2:75b8f7c7781e00b6297f8c63660eaf7afae7937dd7f382f347c7358b5219317b"
-    },
-    {
-      "id": "allenai/molmoweb2_2B_stage1",
-      "name": "molmoweb2_2B_stage1",
-      "modelId": "allenai/molmoweb2_2B_stage1",
-      "provider": "allenai",
-      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
-      "publishedAt": "2026-12-12T00:06:34.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:allenai",
-      "observedAt": "2026-12-16T17:14:14.000Z",
-      "kind": "new",
-      "eventId": "huggingface:allenai:allenai/molmoweb2_2B_stage1:4ce150ad3041e1903b74f3038df9af249309ad0d380c88e894877754ea60cf7b"
-    },
-    {
-      "id": "allenai/molmoweb2_2B",
-      "name": "molmoweb2_2B",
-      "modelId": "allenai/molmoweb2_2B",
-      "provider": "allenai",
-      "url": "https://huggingface.co/allenai/molmoweb2_2B",
-      "publishedAt": "2026-12-12T00:01:43.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:allenai",
-      "observedAt": "2026-12-16T17:14:14.000Z",
-      "kind": "new",
-      "eventId": "huggingface:allenai:allenai/molmoweb2_2B:9438275cf3f38732ae6e52588c726a9f6860d79282afa766b12a72fe58559fca"
-    },
-    {
-      "id": "nvidia/trocar-tele108-ego-v3finger",
-      "name": "trocar-tele108-ego-v3finger",
-      "modelId": "nvidia/trocar-tele108-ego-v3finger",
-      "provider": "nvidia",
-      "url": "https://huggingface.co/nvidia/trocar-tele108-ego-v3finger",
-      "publishedAt": "2026-10-08T03:51:25.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:nvidia",
-      "observedAt": "2026-12-16T17:14:13.949Z",
-      "kind": "new",
-      "eventId": "huggingface:nvidia:nvidia/trocar-tele108-ego-v3finger:5f4b491e06ba808a42a46a52b21879007e3913a8e8740a0a6482406aef95c274"
-    },
-    {
-      "id": "nvidia/trocar-tele30-ego-v3finger",
-      "name": "trocar-tele30-ego-v3finger",
-      "modelId": "nvidia/trocar-tele30-ego-v3finger",
-      "provider": "nvidia",
-      "url": "https://huggingface.co/nvidia/trocar-tele30-ego-v3finger",
-      "publishedAt": "2026-10-08T03:50:47.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:nvidia",
-      "observedAt": "2026-12-16T17:14:13.949Z",
-      "kind": "new",
-      "eventId": "huggingface:nvidia:nvidia/trocar-tele30-ego-v3finger:bdb45469b70423693190ed39ca6424fe2c18d5b42d7038f568f625e7849e804b"
-    },
-    {
-      "id": "nvidia/trocar-tele108-ego-nofinger",
-      "name": "trocar-tele108-ego-nofinger",
-      "modelId": "nvidia/trocar-tele108-ego-nofinger",
-      "provider": "nvidia",
-      "url": "https://huggingface.co/nvidia/trocar-tele108-ego-nofinger",
-      "publishedAt": "2026-10-08T03:50:09.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:nvidia",
-      "observedAt": "2026-12-16T17:14:13.949Z",
-      "kind": "new",
-      "eventId": "huggingface:nvidia:nvidia/trocar-tele108-ego-nofinger:67dc4034765fc0a1f04f230210ab7d908384aa899b69e8bf5ac212913a8a49b5"
-    },
-    {
-      "id": "nvidia/trocar-tele30-ego-nofinger",
-      "name": "trocar-tele30-ego-nofinger",
-      "modelId": "nvidia/trocar-tele30-ego-nofinger",
-      "provider": "nvidia",
-      "url": "https://huggingface.co/nvidia/trocar-tele30-ego-nofinger",
-      "publishedAt": "2026-10-08T03:49:30.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:nvidia",
-      "observedAt": "2026-12-16T17:14:13.949Z",
-      "kind": "new",
-      "eventId": "huggingface:nvidia:nvidia/trocar-tele30-ego-nofinger:ea51c768d9260747dfeb8a81567e5839f81d2f968b9eb7cc337cd765a5c8f647"
-    },
-    {
-      "id": "nvidia/trocar-tele108-ego",
-      "name": "trocar-tele108-ego",
-      "modelId": "nvidia/trocar-tele108-ego",
-      "provider": "nvidia",
-      "url": "https://huggingface.co/nvidia/trocar-tele108-ego",
-      "publishedAt": "2026-10-08T03:45:19.000Z",
-      "category": "huggingface",
-      "openWeights": false,
-      "source": "huggingface:nvidia",
-      "observedAt": "2026-12-16T17:14:13.949Z",
-      "kind": "new",
-      "eventId": "huggingface:nvidia:nvidia/trocar-tele108-ego:98511c441a2e2e2b0826061ecef330494ba31731fefd2841de6556c05a3f029c"
-    },
-    {
-      "id": "tinfoil/deepseek-v4-1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "modelId": "deepseek-v4-1-flash-1214",
-      "provider": "Tinfoil",
-      "url": "https://models.dev/?search=deepseek-v4-1-flash-1214",
-      "publishedAt": "2026-12-14",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T17:14:12.944Z",
-      "kind": "new",
-      "eventId": "models.dev:tinfoil/deepseek-v4-1-flash-1214:31e2c69fa8615f33596d59167a51534415b7744e548e5f3006cbb843ed64a6f5"
-    },
-    {
-      "id": "opencode-go/muse-ember-1.1",
-      "name": "Muse Ember 1.1",
-      "modelId": "muse-ember-1.1",
-      "provider": "OpenCode Go",
-      "url": "https://models.dev/?search=muse-ember-1.1",
-      "publishedAt": "2026-12-16",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-16T17:14:12.944Z",
-      "kind": "new",
-      "eventId": "models.dev:opencode-go/muse-ember-1.1:6fe7844b4f908d3bb9aa77323fe65d6abbb6c83272a558b7292949239270d4f0"
     }
   ]
 }
