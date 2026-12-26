@@ -1,78 +1,120 @@
 {
-  "generatedAt": "2026-12-25T23:59:12.535Z",
+  "generatedAt": "2026-12-26T05:52:42.912Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-25T23:59:10.693Z",
-      "lastSuccess": "2026-12-25T23:59:10.693Z",
+      "lastAttempt": "2026-12-26T05:52:41.948Z",
+      "lastSuccess": "2026-12-26T05:52:41.948Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-25T23:59:11.030Z",
-      "lastSuccess": "2026-12-25T23:59:11.030Z",
+      "lastAttempt": "2026-12-26T05:52:42.341Z",
+      "lastSuccess": "2026-12-26T05:52:42.341Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-25T23:59:11.223Z",
-      "lastSuccess": "2026-12-25T23:59:11.223Z",
+      "lastAttempt": "2026-12-26T05:52:42.413Z",
+      "lastSuccess": "2026-12-26T05:52:42.413Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-25T23:59:11.324Z",
-      "lastSuccess": "2026-12-25T23:59:11.324Z",
+      "lastAttempt": "2026-12-26T05:52:42.448Z",
+      "lastSuccess": "2026-12-26T05:52:42.448Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-25T23:59:11.438Z",
-      "lastSuccess": "2026-12-25T23:59:11.438Z",
+      "lastAttempt": "2026-12-26T05:52:42.473Z",
+      "lastSuccess": "2026-12-26T05:52:42.473Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-25T23:59:11.547Z",
-      "lastSuccess": "2026-12-25T23:59:11.547Z",
+      "lastAttempt": "2026-12-26T05:52:42.635Z",
+      "lastSuccess": "2026-12-26T05:52:42.635Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-25T23:59:11.674Z",
-      "lastSuccess": "2026-12-25T23:59:11.674Z",
+      "lastAttempt": "2026-12-26T05:52:42.679Z",
+      "lastSuccess": "2026-12-26T05:52:42.679Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-25T23:59:11.777Z",
-      "lastSuccess": "2026-12-25T23:59:11.777Z",
+      "lastAttempt": "2026-12-26T05:52:42.730Z",
+      "lastSuccess": "2026-12-26T05:52:42.730Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-25T23:59:11.880Z",
-      "lastSuccess": "2026-12-25T23:59:11.880Z",
+      "lastAttempt": "2026-12-26T05:52:42.761Z",
+      "lastSuccess": "2026-12-26T05:52:42.761Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-25T23:59:11.982Z",
-      "lastSuccess": "2026-12-25T23:59:11.982Z",
+      "lastAttempt": "2026-12-26T05:52:42.782Z",
+      "lastSuccess": "2026-12-26T05:52:42.782Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-25T23:59:12.087Z",
-      "lastSuccess": "2026-12-25T23:59:12.087Z",
+      "lastAttempt": "2026-12-26T05:52:42.819Z",
+      "lastSuccess": "2026-12-26T05:52:42.819Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-25T23:59:12.202Z",
-      "lastSuccess": "2026-12-25T23:59:12.202Z",
+      "lastAttempt": "2026-12-26T05:52:42.837Z",
+      "lastSuccess": "2026-12-26T05:52:42.837Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-25T23:59:12.299Z",
-      "lastSuccess": "2026-12-25T23:59:12.299Z",
+      "lastAttempt": "2026-12-26T05:52:42.856Z",
+      "lastSuccess": "2026-12-26T05:52:42.856Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-25T23:59:12.421Z",
-      "lastSuccess": "2026-12-25T23:59:12.421Z",
+      "lastAttempt": "2026-12-26T05:52:42.884Z",
+      "lastSuccess": "2026-12-26T05:52:42.884Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "chutes/tencent/Hy4.1-Flash-TEE",
+      "name": "Hy4.1 Flash TEE",
+      "modelId": "tencent/Hy4.1-Flash-TEE",
+      "provider": "Chutes",
+      "url": "https://models.dev/?search=tencent%2FHy4.1-Flash-TEE",
+      "publishedAt": "2026-12-24",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-26T05:52:41.948Z",
+      "kind": "new",
+      "eventId": "models.dev:chutes/tencent/Hy4.1-Flash-TEE:8aee4a0c5e248fa9d1d0dd619a603ca19ba079bbd6ddbf50ae66d9288f0ab694"
+    },
+    {
+      "id": "chutes/moonshotai/Kimi-K3.1-Pro-TEE",
+      "name": "Kimi K3.1 Pro TEE",
+      "modelId": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "provider": "Chutes",
+      "url": "https://models.dev/?search=moonshotai%2FKimi-K3.1-Pro-TEE",
+      "publishedAt": "2026-10-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-26T05:52:41.948Z",
+      "kind": "new",
+      "eventId": "models.dev:chutes/moonshotai/Kimi-K3.1-Pro-TEE:0d20181b1f1676e3e2574a689ed3d3a240cb221652b3cda531ac9ce692e55ca9"
+    },
+    {
+      "id": "venice/kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "modelId": "kimi-k3-2-flash",
+      "provider": "Venice AI",
+      "url": "https://models.dev/?search=kimi-k3-2-flash",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-26T05:52:41.948Z",
+      "kind": "new",
+      "eventId": "models.dev:venice/kimi-k3-2-flash:a8ab7fcff59452c4efa2d4ce4aa0bca443702a4bbbe4630f692673987232aef7"
+    },
     {
       "id": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
       "name": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
@@ -14030,48 +14072,6 @@
       "observedAt": "2026-12-17T05:52:04.834Z",
       "kind": "new",
       "eventId": "huggingface:nvidia:nvidia/DenseReward:c20d79db30e8119812083047504c0dd34af4713e6028cf880e4e9d629b4fb5f4"
-    },
-    {
-      "id": "fireworks-ai/accounts/fireworks/models/minimax-m4",
-      "name": "MiniMax-M4",
-      "modelId": "accounts/fireworks/models/minimax-m4",
-      "provider": "Fireworks AI",
-      "url": "https://models.dev/?search=accounts%2Ffireworks%2Fmodels%2Fminimax-m4",
-      "publishedAt": "2026-12-03",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T05:52:03.831Z",
-      "kind": "new",
-      "eventId": "models.dev:fireworks-ai/accounts/fireworks/models/minimax-m4:a2e73e3fb9285be115443347a9dfb0437573db07a39af23836d8fda0fba6b624"
-    },
-    {
-      "id": "llmgateway/muse-ember-1.1",
-      "name": "Muse Ember 1.1",
-      "modelId": "muse-ember-1.1",
-      "provider": "DevPass (LLM Gateway)",
-      "url": "https://models.dev/?search=muse-ember-1.1",
-      "publishedAt": "2026-12-08",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T05:52:03.831Z",
-      "kind": "new",
-      "eventId": "models.dev:llmgateway/muse-ember-1.1:72963ce2f2d0d17b837ac6aebe9c48e3c10fa39c936eb266dfaf0cbf1ba88a66"
-    },
-    {
-      "id": "nearai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "modelId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "provider": "NEAR AI Cloud",
-      "url": "https://models.dev/?search=deepseek-ai%2FDeepSeek-V4.1-Flash-1214",
-      "publishedAt": "2026-12-14",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T05:52:03.831Z",
-      "kind": "new",
-      "eventId": "models.dev:nearai/deepseek-ai/DeepSeek-V4.1-Flash-1214:27f4235c2bb1997b6dc8735dbf6d0be2d2df18afcae0f86cc21eab5c6f70241f"
     }
   ]
 }
