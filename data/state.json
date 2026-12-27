@@ -12704,10 +12704,14 @@
         "chutes/Qwen/Qwen3-30B-A3B-Instruct-2507-TEE": "2aa19a7991c912bae581c017ebf5a278d39ae84aa17e27674abd83ebf21616fe",
         "orcarouter/kimi/kimi-k3.2-flash": "e2fc9970ce42d7c5c5b18001a16c7bfb1e7263afe90c5c1546dac0a508acc1b1",
         "openrouter/openai/gpt-oss-120b:tee": "53cb121815673fb911f1de9fa9569c25c4a31c58c910bb6efbfb4cabd5feaedc",
-        "openrouter/deepseek/deepseek-v3.2:tee": "939c4ab1417c1974dd4e27b32389a5a89bf34d024d76c53167ed232593bfceac"
+        "openrouter/deepseek/deepseek-v3.2:tee": "939c4ab1417c1974dd4e27b32389a5a89bf34d024d76c53167ed232593bfceac",
+        "llmgateway-providers/flexai/inkling-2-mini": "e447d7c89c66cc1360ab557a9aaa7005aca406992cfb6419a0d0bb027ef3b8a9",
+        "kilo/meta/muse-glimmer-1.5:tee": "c2116bf18e1c9893bfc7183436bc70daf49b54c8031651f9667471a7264c8b19",
+        "nano-gpt/TEE/qwen3-30b-a3b-instruct-2507": "cdf03d54ccc80d4146aef463560c1f22d7e0b8f50c06ea0fa98ad3450fc09467",
+        "openrouter/meta/muse-glimmer-1.5:tee": "9d01b9b37988de8694cc1dac11f933db386cbeb43cea333568b778aa1aaf8e74"
       },
-      "lastAttempt": "2026-12-27T05:44:51.563Z",
-      "lastSuccess": "2026-12-27T05:44:51.563Z",
+      "lastAttempt": "2026-12-27T13:16:28.414Z",
+      "lastSuccess": "2026-12-27T13:16:28.414Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
@@ -12814,8 +12818,8 @@
         "deepseek-ai/deepseek-coder-33b-instruct": "b2394bf25af53669dcf2fa1814da440fe8e280f55ea5f5be4e12eb030138e67a",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "8bd37aa5fedf86a1055cab5e0eaa2d2b049b57b5cb56d531622e492aaf5e7ed0"
       },
-      "lastAttempt": "2026-12-27T05:44:52.039Z",
-      "lastSuccess": "2026-12-27T05:44:52.039Z",
+      "lastAttempt": "2026-12-27T13:16:28.873Z",
+      "lastSuccess": "2026-12-27T13:16:28.873Z",
       "error": null
     },
     "huggingface:Qwen": {
@@ -12923,8 +12927,8 @@
         "Qwen/Qwen4-35B-A3B-FP8": "326fe2370e726164a15f3e550530a1af4b2f68e5fdcd24d5a546116b4439cd41",
         "Qwen/Qwen4-35B-A3B": "362f4790c78db28d9e54603acf56cf9f34f67292950268e0875f86af77d3fcb9"
       },
-      "lastAttempt": "2026-12-27T05:44:52.105Z",
-      "lastSuccess": "2026-12-27T05:44:52.105Z",
+      "lastAttempt": "2026-12-27T13:16:29.013Z",
+      "lastSuccess": "2026-12-27T13:16:29.013Z",
       "error": null
     },
     "huggingface:meta-llama": {
@@ -13000,8 +13004,8 @@
         "meta-llama/Llama-2-7b-chat": "c7ebf46c390f9d4e3abfbc91bd7f8e8c8eac907109ef98f7eb2534d6a35f0567",
         "meta-llama/Llama-2-7b": "86e1df82c191efebdb09d03b016bffbc348e7bf5cb5fee609d223937e80b464e"
       },
-      "lastAttempt": "2026-12-27T05:44:52.134Z",
-      "lastSuccess": "2026-12-27T05:44:52.134Z",
+      "lastAttempt": "2026-12-27T13:16:29.075Z",
+      "lastSuccess": "2026-12-27T13:16:29.075Z",
       "error": null
     },
     "huggingface:mistralai": {
@@ -13095,8 +13099,8 @@
         "mistralai/NemoChonk-Nano-95B-A7B-Preview": "6e260b148c5da7200016ce0d4bf34c2c94dd22dd156ea360c35c82feb5ba2e83",
         "mistralai/NemoChonk-Flash-422B-A24B-Preview": "ee87ddb3cd46d0696dd33fb71f49deed96966842123f83e06ad1adca5c10e25f"
       },
-      "lastAttempt": "2026-12-27T05:44:52.167Z",
-      "lastSuccess": "2026-12-27T05:44:52.167Z",
+      "lastAttempt": "2026-12-27T13:16:29.141Z",
+      "lastSuccess": "2026-12-27T13:16:29.141Z",
       "error": null
     },
     "huggingface:google": {
@@ -13211,8 +13215,8 @@
         "google/gnm-v4": "3e3d4c2022497c22f3faeb2ceb36086eb2df0692fd1970719b1b5c0fb86ef213",
         "google/embeddinggemma-biomed": "a3ebd5113e93ed61947bd16ef79ef726c818fe040ff0c6b1cf5eac8cd54bf524"
       },
-      "lastAttempt": "2026-12-27T05:44:52.206Z",
-      "lastSuccess": "2026-12-27T05:44:52.206Z",
+      "lastAttempt": "2026-12-27T13:16:29.206Z",
+      "lastSuccess": "2026-12-27T13:16:29.206Z",
       "error": null
     },
     "huggingface:microsoft": {
@@ -13334,8 +13338,8 @@
         "microsoft/moge-3-vitg": "6b22a78fb53aa77cadf2f10fac08ae243fdb927b2f206e70a2dbc6cef9f086f2",
         "microsoft/moge-3-vitl": "e6f50712a05a0116bb36d637aa19af78d4e0106eee48fb37713b30b8ab944c73"
       },
-      "lastAttempt": "2026-12-27T05:44:52.235Z",
-      "lastSuccess": "2026-12-27T05:44:52.235Z",
+      "lastAttempt": "2026-12-27T13:16:29.271Z",
+      "lastSuccess": "2026-12-27T13:16:29.271Z",
       "error": null
     },
     "huggingface:nvidia": {
@@ -13488,8 +13492,8 @@
         "nvidia/FoundationFlow": "175843118122184e9c537ba7219bb0309be7dd4cb692d09614dec6b46b2e0b01",
         "nvidia/ADEPT": "b379da0d28f3a70d16e557c4464d58f09c0464f6a7d427ad72beadd73166361d"
       },
-      "lastAttempt": "2026-12-27T05:44:52.261Z",
-      "lastSuccess": "2026-12-27T05:44:52.261Z",
+      "lastAttempt": "2026-12-27T13:16:29.334Z",
+      "lastSuccess": "2026-12-27T13:16:29.334Z",
       "error": null
     },
     "huggingface:openai": {
@@ -13534,8 +13538,8 @@
         "openai/clip-vit-base-patch32": "95bad2bc71104857d541265fe25126289402b9959c745686224d3f75038e06ba",
         "openai/clip-vit-base-patch16": "ff56f0e0bf4408595e0fb6f59be697315ca766ae09757d19e5e9b59edb3ace97"
       },
-      "lastAttempt": "2026-12-27T05:44:52.303Z",
-      "lastSuccess": "2026-12-27T05:44:52.303Z",
+      "lastAttempt": "2026-12-27T13:16:29.402Z",
+      "lastSuccess": "2026-12-27T13:16:29.402Z",
       "error": null
     },
     "huggingface:allenai": {
@@ -13671,8 +13675,8 @@
         "allenai/SamudrACE2-CM4": "6cee0cf81079a9c8a723d50d3447e01b69c0f198dc654188a3aef0a492b87d0e",
         "allenai/Olmo-Research-Preview-72B-A4B-Base": "3569c59cbf8d74a46b9e6075d467fe08430669fb30579edc4c25c7b7b5eaf61b"
       },
-      "lastAttempt": "2026-12-27T05:44:52.325Z",
-      "lastSuccess": "2026-12-27T05:44:52.325Z",
+      "lastAttempt": "2026-12-27T13:16:29.459Z",
+      "lastSuccess": "2026-12-27T13:16:29.459Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
@@ -13702,8 +13706,8 @@
         "MiniMaxAI/MiniMax-VL-01": "3ab1204ee974808df282a8899aac834a98e62ea8f58c4aefeffb5138de00c2b2",
         "MiniMaxAI/MiniMax-Text-01": "cc43306d91ca2746360ce99ceed49828e8bd57c2d8b939cb7c7928da91c2e014"
       },
-      "lastAttempt": "2026-12-27T05:44:52.353Z",
-      "lastSuccess": "2026-12-27T05:44:52.353Z",
+      "lastAttempt": "2026-12-27T13:16:29.527Z",
+      "lastSuccess": "2026-12-27T13:16:29.527Z",
       "error": null
     },
     "huggingface:moonshotai": {
@@ -13729,8 +13733,8 @@
         "moonshotai/Moonlight-16B-A3B-Instruct": "e28889073bcc17d3cc5ed7ea70ca8a204acba70441f4315738f0cfa1c613d9b2",
         "moonshotai/Moonlight-16B-A3B": "30893c2b3de2873c2e035e641ff1f5bcfd958fc6d975ef5a8178b2704eb0afae"
       },
-      "lastAttempt": "2026-12-27T05:44:52.371Z",
-      "lastSuccess": "2026-12-27T05:44:52.371Z",
+      "lastAttempt": "2026-12-27T13:16:29.583Z",
+      "lastSuccess": "2026-12-27T13:16:29.583Z",
       "error": null
     },
     "huggingface:zai-org": {
@@ -13839,8 +13843,8 @@
         "zai-org/GLM-5.4": "4a88d48c71712cd3dfa69d05141ca9340c268d2c665d1b137c58859f7713f1d6",
         "zai-org/GLM-5.4-FP8": "64ee6073b3a95e0a8b9e4c615984085c4443045211f1395ce557688350afe799"
       },
-      "lastAttempt": "2026-12-27T05:44:52.388Z",
-      "lastSuccess": "2026-12-27T05:44:52.388Z",
+      "lastAttempt": "2026-12-27T13:16:29.638Z",
+      "lastSuccess": "2026-12-27T13:16:29.638Z",
       "error": null
     },
     "huggingface:tencent": {
@@ -13987,12 +13991,68 @@
         "tencent/Hy4.1-flash": "7e880156593b69121a6854c2fa1e0a39ae7d5b3bec829221f9e36d126c5e58ca",
         "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": "19c5d9cd28154b62621783673e9fd6b3a54e318d9bb1aa9e647b6a4872e9fcf6"
       },
-      "lastAttempt": "2026-12-27T05:44:52.418Z",
-      "lastSuccess": "2026-12-27T05:44:52.418Z",
+      "lastAttempt": "2026-12-27T13:16:29.700Z",
+      "lastSuccess": "2026-12-27T13:16:29.700Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "llmgateway-providers/flexai/inkling-2-mini",
+      "name": "Inkling 2 Mini (flexai)",
+      "modelId": "flexai/inkling-2-mini",
+      "provider": "LLM Gateway",
+      "url": "https://models.dev/?search=flexai%2Finkling-2-mini",
+      "publishedAt": "2026-11-20",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-27T13:16:28.414Z",
+      "kind": "new",
+      "eventId": "models.dev:llmgateway-providers/flexai/inkling-2-mini:e447d7c89c66cc1360ab557a9aaa7005aca406992cfb6419a0d0bb027ef3b8a9"
+    },
+    {
+      "id": "kilo/meta/muse-glimmer-1.5:tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "modelId": "meta/muse-glimmer-1.5:tee",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=meta%2Fmuse-glimmer-1.5%3Atee",
+      "publishedAt": "2026-12-18",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-27T13:16:28.414Z",
+      "kind": "new",
+      "eventId": "models.dev:kilo/meta/muse-glimmer-1.5:tee:c2116bf18e1c9893bfc7183436bc70daf49b54c8031651f9667471a7264c8b19"
+    },
+    {
+      "id": "nano-gpt/TEE/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen3 30B A3B Instruct 2507 TEE",
+      "modelId": "TEE/qwen3-30b-a3b-instruct-2507",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=TEE%2Fqwen3-30b-a3b-instruct-2507",
+      "publishedAt": "2025-07-28",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-27T13:16:28.414Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/TEE/qwen3-30b-a3b-instruct-2507:cdf03d54ccc80d4146aef463560c1f22d7e0b8f50c06ea0fa98ad3450fc09467"
+    },
+    {
+      "id": "openrouter/meta/muse-glimmer-1.5:tee",
+      "name": "Muse Glimmer 1.5 (TEE)",
+      "modelId": "meta/muse-glimmer-1.5:tee",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=meta%2Fmuse-glimmer-1.5%3Atee",
+      "publishedAt": "2026-12-18",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-27T13:16:28.414Z",
+      "kind": "new",
+      "eventId": "models.dev:openrouter/meta/muse-glimmer-1.5:tee:9d01b9b37988de8694cc1dac11f933db386cbeb43cea333568b778aa1aaf8e74"
+    },
     {
       "id": "kilo/openai/gpt-oss-120b:tee",
       "name": "OpenAI: gpt-oss-120b (TEE)",
@@ -27936,62 +27996,6 @@
       "observedAt": "2026-12-17T23:38:49.936Z",
       "kind": "new",
       "eventId": "models.dev:abacus/gemini-4-hydrogen:0bb3b230e8490ead62114d71a036359eeec62bde13a7d46e6e053faa92eeb38b"
-    },
-    {
-      "id": "abacus/gpt-6.2-astra",
-      "name": "GPT-6.2 Astra",
-      "modelId": "gpt-6.2-astra",
-      "provider": "Abacus",
-      "url": "https://models.dev/?search=gpt-6.2-astra",
-      "publishedAt": "2026-11-17",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T23:38:49.936Z",
-      "kind": "new",
-      "eventId": "models.dev:abacus/gpt-6.2-astra:4b3a26e9cc7cd2d6b26a8a413e43222b2de242a358decde0559c8d0634a21d03"
-    },
-    {
-      "id": "abacus/gpt-6-sol",
-      "name": "GPT-6 Sol",
-      "modelId": "gpt-6-sol",
-      "provider": "Abacus",
-      "url": "https://models.dev/?search=gpt-6-sol",
-      "publishedAt": "2026-09-22",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T23:38:49.936Z",
-      "kind": "new",
-      "eventId": "models.dev:abacus/gpt-6-sol:aa3746e1a4d4e6a6f872ab1f730ec5fc9c505434bb1e862cbc5bbd43d3c2c16c"
-    },
-    {
-      "id": "abacus/gpt-6.2-sol",
-      "name": "GPT-6.2 Sol",
-      "modelId": "gpt-6.2-sol",
-      "provider": "Abacus",
-      "url": "https://models.dev/?search=gpt-6.2-sol",
-      "publishedAt": "2026-11-17",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T23:38:49.936Z",
-      "kind": "new",
-      "eventId": "models.dev:abacus/gpt-6.2-sol:76402ef06ec0351a8379c523fc292075e13072cdde5a9e615d08f5b1352cc8a9"
-    },
-    {
-      "id": "abacus/qwen4-max",
-      "name": "Qwen4 Max",
-      "modelId": "qwen4-max",
-      "provider": "Abacus",
-      "url": "https://models.dev/?search=qwen4-max",
-      "publishedAt": "2026-11-16",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-17T23:38:49.936Z",
-      "kind": "new",
-      "eventId": "models.dev:abacus/qwen4-max:e9b1771e3e8e83c0ea6b05c308b9f81910ce31bfa276f0dd701f2e0da3bbc218"
     }
   ]
 }
