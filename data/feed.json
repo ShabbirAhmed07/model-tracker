@@ -1,78 +1,148 @@
 {
-  "generatedAt": "2026-12-29T02:57:22.822Z",
+  "generatedAt": "2026-12-29T12:32:35.432Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-29T02:57:22.099Z",
-      "lastSuccess": "2026-12-29T02:57:22.099Z",
+      "lastAttempt": "2026-12-29T12:32:34.513Z",
+      "lastSuccess": "2026-12-29T12:32:34.513Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-29T02:57:22.456Z",
-      "lastSuccess": "2026-12-29T02:57:22.456Z",
+      "lastAttempt": "2026-12-29T12:32:34.927Z",
+      "lastSuccess": "2026-12-29T12:32:34.927Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-29T02:57:22.509Z",
-      "lastSuccess": "2026-12-29T02:57:22.509Z",
+      "lastAttempt": "2026-12-29T12:32:34.985Z",
+      "lastSuccess": "2026-12-29T12:32:34.985Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-29T02:57:22.536Z",
-      "lastSuccess": "2026-12-29T02:57:22.536Z",
+      "lastAttempt": "2026-12-29T12:32:35.027Z",
+      "lastSuccess": "2026-12-29T12:32:35.027Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-29T02:57:22.560Z",
-      "lastSuccess": "2026-12-29T02:57:22.560Z",
+      "lastAttempt": "2026-12-29T12:32:35.071Z",
+      "lastSuccess": "2026-12-29T12:32:35.071Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-29T02:57:22.592Z",
-      "lastSuccess": "2026-12-29T02:57:22.592Z",
+      "lastAttempt": "2026-12-29T12:32:35.091Z",
+      "lastSuccess": "2026-12-29T12:32:35.091Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-29T02:57:22.625Z",
-      "lastSuccess": "2026-12-29T02:57:22.625Z",
+      "lastAttempt": "2026-12-29T12:32:35.114Z",
+      "lastSuccess": "2026-12-29T12:32:35.114Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-29T02:57:22.654Z",
-      "lastSuccess": "2026-12-29T02:57:22.654Z",
+      "lastAttempt": "2026-12-29T12:32:35.222Z",
+      "lastSuccess": "2026-12-29T12:32:35.222Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-29T02:57:22.683Z",
-      "lastSuccess": "2026-12-29T02:57:22.683Z",
+      "lastAttempt": "2026-12-29T12:32:35.247Z",
+      "lastSuccess": "2026-12-29T12:32:35.247Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-29T02:57:22.702Z",
-      "lastSuccess": "2026-12-29T02:57:22.702Z",
+      "lastAttempt": "2026-12-29T12:32:35.268Z",
+      "lastSuccess": "2026-12-29T12:32:35.268Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-29T02:57:22.731Z",
-      "lastSuccess": "2026-12-29T02:57:22.731Z",
+      "lastAttempt": "2026-12-29T12:32:35.350Z",
+      "lastSuccess": "2026-12-29T12:32:35.350Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-29T02:57:22.748Z",
-      "lastSuccess": "2026-12-29T02:57:22.748Z",
+      "lastAttempt": "2026-12-29T12:32:35.373Z",
+      "lastSuccess": "2026-12-29T12:32:35.373Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-29T02:57:22.768Z",
-      "lastSuccess": "2026-12-29T02:57:22.768Z",
+      "lastAttempt": "2026-12-29T12:32:35.391Z",
+      "lastSuccess": "2026-12-29T12:32:35.391Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-29T02:57:22.796Z",
-      "lastSuccess": "2026-12-29T02:57:22.796Z",
+      "lastAttempt": "2026-12-29T12:32:35.412Z",
+      "lastSuccess": "2026-12-29T12:32:35.412Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "abacus/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "modelId": "kimi-k3.2-flash",
+      "provider": "Abacus",
+      "url": "https://models.dev/?search=kimi-k3.2-flash",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-29T12:32:34.513Z",
+      "kind": "new",
+      "eventId": "models.dev:abacus/kimi-k3.2-flash:fcf0878cdd8a624c17376c4b86c949cafdcc5e2e74628f26f312e278f5016ebe"
+    },
+    {
+      "id": "trustedrouter/moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "provider": "TrustedRouter",
+      "url": "https://models.dev/?search=moonshotai%2Fkimi-k3.2-flash",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2026-12-29T12:32:34.513Z",
+      "kind": "new",
+      "eventId": "models.dev:trustedrouter/moonshotai/kimi-k3.2-flash:f31d7dabb011b3d9600df8e9e3cbd44d92ed9e04df45a76717561cb9b144970e"
+    },
+    {
+      "id": "trustedrouter/inclusionai/ling-3.1-flash",
+      "name": "Ling 3.1 Flash",
+      "modelId": "inclusionai/ling-3.1-flash",
+      "provider": "TrustedRouter",
+      "url": "https://models.dev/?search=inclusionai%2Fling-3.1-flash",
+      "publishedAt": "2026-09-29",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-29T12:32:34.513Z",
+      "kind": "updated",
+      "eventId": "models.dev:trustedrouter/inclusionai/ling-3.1-flash:f6f3572e2d1b683f213b660baba479566428e2136a703d1073841827b2a67049"
+    },
+    {
+      "id": "entrim/Qwen/Qwen4-35B-A3B",
+      "name": "Qwen4 35B-A3B",
+      "modelId": "Qwen/Qwen4-35B-A3B",
+      "provider": "Entrim",
+      "url": "https://models.dev/?search=Qwen%2FQwen4-35B-A3B",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-29T12:32:34.513Z",
+      "kind": "new",
+      "eventId": "models.dev:entrim/Qwen/Qwen4-35B-A3B:14a7ef05542f77e0abfa068bda5833a282807e63cd3191b44108f397afb3d1f9"
+    },
+    {
+      "id": "wandb/thinkingmachines/Inkling-2-Small",
+      "name": "Inkling 2 Small",
+      "modelId": "thinkingmachines/Inkling-2-Small",
+      "provider": "CoreWeave",
+      "url": "https://models.dev/?search=thinkingmachines%2FInkling-2-Small",
+      "publishedAt": "2026-11-05",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2026-12-29T12:32:34.513Z",
+      "kind": "new",
+      "eventId": "models.dev:wandb/thinkingmachines/Inkling-2-Small:babe429ce4f86cfddb3b12edfeb3d1c293b8968a1c0ec67f673045ec5db3d16e"
+    },
     {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
       "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
@@ -14002,76 +14072,6 @@
       "observedAt": "2026-12-18T12:45:21.454Z",
       "kind": "new",
       "eventId": "models.dev:llmgateway/mistral-5-nano:15e5c6a6037bbbaee46b22e3c561415a97b2a8ff0698ce3b7f5d6600792474f9"
-    },
-    {
-      "id": "llmgateway/mistral-nemo",
-      "name": "Mistral Nemo",
-      "modelId": "mistral-nemo",
-      "provider": "DevPass (LLM Gateway)",
-      "url": "https://models.dev/?search=mistral-nemo",
-      "publishedAt": "2024-07-18",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-18T12:45:21.454Z",
-      "kind": "new",
-      "eventId": "models.dev:llmgateway/mistral-nemo:bea1c5aec35026337abf58a9073abb783fa7cc70cc9f145eedf7aa4d7bd5bfaf"
-    },
-    {
-      "id": "llmgateway/mistral-5-flash",
-      "name": "Mistral 5 Flash",
-      "modelId": "mistral-5-flash",
-      "provider": "DevPass (LLM Gateway)",
-      "url": "https://models.dev/?search=mistral-5-flash",
-      "publishedAt": "2026-12-17",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-18T12:45:21.454Z",
-      "kind": "new",
-      "eventId": "models.dev:llmgateway/mistral-5-flash:cebd156a9bab4a112583a4aea4ed2e03d1bd137ae1564a62b95e84d87ef8bcbe"
-    },
-    {
-      "id": "saygm/deepseek-v4.1-flash-1214-tee",
-      "name": "DeepSeek V4.1 Flash 1214 TEE",
-      "modelId": "deepseek-v4.1-flash-1214-tee",
-      "provider": "SayGM",
-      "url": "https://models.dev/?search=deepseek-v4.1-flash-1214-tee",
-      "publishedAt": "2026-12-14",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-18T05:22:48.538Z",
-      "kind": "new",
-      "eventId": "models.dev:saygm/deepseek-v4.1-flash-1214-tee:63743dd0e89f10949112f410f5db9ffed480a7b076bd75d6571113425fc0f24b"
-    },
-    {
-      "id": "saygm/ergo-1.0-tee",
-      "name": "Ergo 1.0 TEE",
-      "modelId": "ergo-1.0-tee",
-      "provider": "SayGM",
-      "url": "https://models.dev/?search=ergo-1.0-tee",
-      "publishedAt": "2026-12-01",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-18T05:22:48.538Z",
-      "kind": "new",
-      "eventId": "models.dev:saygm/ergo-1.0-tee:4c14ee5a0e1a31838ef0aeee6a903feb7c174763c25ce6699154c86b468cd782"
-    },
-    {
-      "id": "saygm/gemma-4-26b-a4b-it-tee",
-      "name": "Gemma 4 26B A4B IT TEE",
-      "modelId": "gemma-4-26b-a4b-it-tee",
-      "provider": "SayGM",
-      "url": "https://models.dev/?search=gemma-4-26b-a4b-it-tee",
-      "publishedAt": "2026-04-02",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-18T05:22:48.538Z",
-      "kind": "new",
-      "eventId": "models.dev:saygm/gemma-4-26b-a4b-it-tee:cefde40388b63c03aca538e4a3581f9749e4c832561aee31266b68f4b3908a22"
     }
   ]
 }
