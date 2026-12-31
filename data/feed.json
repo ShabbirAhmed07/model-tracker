@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-12-30T23:28:11.856Z",
+  "generatedAt": "2026-12-31T01:03:09.061Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2026-12-30T23:28:10.858Z",
-      "lastSuccess": "2026-12-30T23:28:10.858Z",
+      "lastAttempt": "2026-12-31T01:03:07.595Z",
+      "lastSuccess": "2026-12-31T01:03:07.595Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2026-12-30T23:28:11.474Z",
-      "lastSuccess": "2026-12-30T23:28:11.474Z",
+      "lastAttempt": "2026-12-31T01:03:08.413Z",
+      "lastSuccess": "2026-12-31T01:03:08.413Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2026-12-30T23:28:11.523Z",
-      "lastSuccess": "2026-12-30T23:28:11.523Z",
+      "lastAttempt": "2026-12-31T01:03:08.474Z",
+      "lastSuccess": "2026-12-31T01:03:08.474Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2026-12-30T23:28:11.553Z",
-      "lastSuccess": "2026-12-30T23:28:11.553Z",
+      "lastAttempt": "2026-12-31T01:03:08.523Z",
+      "lastSuccess": "2026-12-31T01:03:08.523Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2026-12-30T23:28:11.586Z",
-      "lastSuccess": "2026-12-30T23:28:11.586Z",
+      "lastAttempt": "2026-12-31T01:03:08.575Z",
+      "lastSuccess": "2026-12-31T01:03:08.575Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2026-12-30T23:28:11.613Z",
-      "lastSuccess": "2026-12-30T23:28:11.613Z",
+      "lastAttempt": "2026-12-31T01:03:08.624Z",
+      "lastSuccess": "2026-12-31T01:03:08.624Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2026-12-30T23:28:11.646Z",
-      "lastSuccess": "2026-12-30T23:28:11.646Z",
+      "lastAttempt": "2026-12-31T01:03:08.677Z",
+      "lastSuccess": "2026-12-31T01:03:08.677Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2026-12-30T23:28:11.675Z",
-      "lastSuccess": "2026-12-30T23:28:11.675Z",
+      "lastAttempt": "2026-12-31T01:03:08.727Z",
+      "lastSuccess": "2026-12-31T01:03:08.727Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2026-12-30T23:28:11.713Z",
-      "lastSuccess": "2026-12-30T23:28:11.713Z",
+      "lastAttempt": "2026-12-31T01:03:08.781Z",
+      "lastSuccess": "2026-12-31T01:03:08.781Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2026-12-30T23:28:11.733Z",
-      "lastSuccess": "2026-12-30T23:28:11.733Z",
+      "lastAttempt": "2026-12-31T01:03:08.825Z",
+      "lastSuccess": "2026-12-31T01:03:08.825Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2026-12-30T23:28:11.765Z",
-      "lastSuccess": "2026-12-30T23:28:11.765Z",
+      "lastAttempt": "2026-12-31T01:03:08.882Z",
+      "lastSuccess": "2026-12-31T01:03:08.882Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2026-12-30T23:28:11.783Z",
-      "lastSuccess": "2026-12-30T23:28:11.783Z",
+      "lastAttempt": "2026-12-31T01:03:08.922Z",
+      "lastSuccess": "2026-12-31T01:03:08.922Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2026-12-30T23:28:11.800Z",
-      "lastSuccess": "2026-12-30T23:28:11.800Z",
+      "lastAttempt": "2026-12-31T01:03:08.961Z",
+      "lastSuccess": "2026-12-31T01:03:08.961Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2026-12-30T23:28:11.828Z",
-      "lastSuccess": "2026-12-30T23:28:11.828Z",
+      "lastAttempt": "2026-12-31T01:03:09.015Z",
+      "lastSuccess": "2026-12-31T01:03:09.015Z",
       "error": null
     }
   },
