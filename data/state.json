@@ -12873,10 +12873,19 @@
         "apiko/deepseek-v4.1-flash-1214": "db09440296a66fa693f5c1dcdaa97139d79174aa83b9cbf10a5d2aae694857b5",
         "kilo/z-ai/glm-5.4:tee": "bdf0ce84ea0e36778f31defe274335f13c6aee31a3ae68a6b433f250fcb84fc2",
         "nano-gpt/bytedance/doubao-seed-2.1-pro": "d8ebb171897aabe1056ae4f5c21c71b64674f72ea7523930494b0969366b3e2f",
-        "modular/deepseek/deepseek-v4.1-flash-1214": "cd8c35d5bbf7dff805c7ac14f6b4066d2981e49898c5c5e1dc42a281444b54c8"
+        "modular/deepseek/deepseek-v4.1-flash-1214": "cd8c35d5bbf7dff805c7ac14f6b4066d2981e49898c5c5e1dc42a281444b54c8",
+        "nebius/moonshotai/Kimi-K3.2-Flash": "a34c748fb1677ff4d9ccd576cddc17e6df99ee7e38f3273efd7f08ed5527a1ea",
+        "llmgateway-providers/fireworks/kimi-k3.2-flash": "31dabb93bfb0b0c692f4944ebba389c71fdae084c0bdab13950053b4648cb6ad",
+        "coralbricks/qwen4-35b-a3b-abliterated-fast": "ffe78f262cfd44f06e645f0b75c8bb450045836398c262a8f403c4f3750691a5",
+        "coralbricks/qwen4-35b-a3b-abliterated": "28ddeed2042faacab6ed04757ceb9648ab2c20371c8b94de1e518c0c59557094",
+        "coralbricks/qwen4-35b-a3b-fast": "2293b9e8d726e81f542f2b5194e871c154050ddedc0b1ed06e971460958654a5",
+        "coralbricks/glm-5.4-abliterated-value": "cd3837057c91949f70725e86eb47858c8bf946fae55556053102dfda31d119bd",
+        "coralbricks/glm-5.4-value": "59478ea9e18427edc326897d0ac5a985405e33a8a52485a88187950d33e9515e",
+        "coralbricks/qwen4-35b-a3b-abliterated-value": "55ea04a354759fa95c35f0732743ff45f043f49304adddca85d1a3106f380229",
+        "coralbricks/deepseek-v4.1-flash-abliterated-fast": "8c98c739352dedb200b9fcde422e71e6d0154b9ac7902255a7ac519ab72ad8a1"
       },
-      "lastAttempt": "2026-12-31T23:36:54.706Z",
-      "lastSuccess": "2026-12-31T23:36:54.706Z",
+      "lastAttempt": "2027-01-01T06:54:03.404Z",
+      "lastSuccess": "2027-01-01T06:54:03.404Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
@@ -12983,8 +12992,8 @@
         "deepseek-ai/deepseek-coder-33b-instruct": "b2394bf25af53669dcf2fa1814da440fe8e280f55ea5f5be4e12eb030138e67a",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "8bd37aa5fedf86a1055cab5e0eaa2d2b049b57b5cb56d531622e492aaf5e7ed0"
       },
-      "lastAttempt": "2026-12-31T23:36:55.176Z",
-      "lastSuccess": "2026-12-31T23:36:55.176Z",
+      "lastAttempt": "2027-01-01T06:54:03.894Z",
+      "lastSuccess": "2027-01-01T06:54:03.894Z",
       "error": null
     },
     "huggingface:Qwen": {
@@ -13092,8 +13101,8 @@
         "Qwen/Qwen4-35B-A3B-FP8": "326fe2370e726164a15f3e550530a1af4b2f68e5fdcd24d5a546116b4439cd41",
         "Qwen/Qwen4-35B-A3B": "362f4790c78db28d9e54603acf56cf9f34f67292950268e0875f86af77d3fcb9"
       },
-      "lastAttempt": "2026-12-31T23:36:55.300Z",
-      "lastSuccess": "2026-12-31T23:36:55.300Z",
+      "lastAttempt": "2027-01-01T06:54:04.060Z",
+      "lastSuccess": "2027-01-01T06:54:04.060Z",
       "error": null
     },
     "huggingface:meta-llama": {
@@ -13169,8 +13178,8 @@
         "meta-llama/Llama-2-7b-chat": "c7ebf46c390f9d4e3abfbc91bd7f8e8c8eac907109ef98f7eb2534d6a35f0567",
         "meta-llama/Llama-2-7b": "86e1df82c191efebdb09d03b016bffbc348e7bf5cb5fee609d223937e80b464e"
       },
-      "lastAttempt": "2026-12-31T23:36:55.372Z",
-      "lastSuccess": "2026-12-31T23:36:55.372Z",
+      "lastAttempt": "2027-01-01T06:54:04.170Z",
+      "lastSuccess": "2027-01-01T06:54:04.170Z",
       "error": null
     },
     "huggingface:mistralai": {
@@ -13264,8 +13273,8 @@
         "mistralai/NemoChonk-Nano-95B-A7B-Preview": "6e260b148c5da7200016ce0d4bf34c2c94dd22dd156ea360c35c82feb5ba2e83",
         "mistralai/NemoChonk-Flash-422B-A24B-Preview": "ee87ddb3cd46d0696dd33fb71f49deed96966842123f83e06ad1adca5c10e25f"
       },
-      "lastAttempt": "2026-12-31T23:36:55.419Z",
-      "lastSuccess": "2026-12-31T23:36:55.419Z",
+      "lastAttempt": "2027-01-01T06:54:04.260Z",
+      "lastSuccess": "2027-01-01T06:54:04.260Z",
       "error": null
     },
     "huggingface:google": {
@@ -13380,8 +13389,8 @@
         "google/gnm-v4": "3e3d4c2022497c22f3faeb2ceb36086eb2df0692fd1970719b1b5c0fb86ef213",
         "google/embeddinggemma-biomed": "a3ebd5113e93ed61947bd16ef79ef726c818fe040ff0c6b1cf5eac8cd54bf524"
       },
-      "lastAttempt": "2026-12-31T23:36:55.471Z",
-      "lastSuccess": "2026-12-31T23:36:55.471Z",
+      "lastAttempt": "2027-01-01T06:54:04.355Z",
+      "lastSuccess": "2027-01-01T06:54:04.355Z",
       "error": null
     },
     "huggingface:microsoft": {
@@ -13504,8 +13513,8 @@
         "microsoft/moge-3-vitl": "e6f50712a05a0116bb36d637aa19af78d4e0106eee48fb37713b30b8ab944c73",
         "microsoft/MoGe-4D": "2053773c619953d7ae243d6f8496d76c6e47bd5413f3bec733224b1a44fa47f6"
       },
-      "lastAttempt": "2026-12-31T23:36:55.527Z",
-      "lastSuccess": "2026-12-31T23:36:55.527Z",
+      "lastAttempt": "2027-01-01T06:54:04.467Z",
+      "lastSuccess": "2027-01-01T06:54:04.467Z",
       "error": null
     },
     "huggingface:nvidia": {
@@ -13659,10 +13668,11 @@
         "nvidia/ADEPT": "b379da0d28f3a70d16e557c4464d58f09c0464f6a7d427ad72beadd73166361d",
         "nvidia/C-RADIOv5-B": "315910461e376b04b349db8fd8b197480c518acec7b10a74f87c596ef2c1107e",
         "nvidia/C-RADIOv5-H": "279c5e45477db38fd94646ba20bb1c60d89e5094689364b9808dbd94ff932a8e",
-        "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF": "1473354048d7b1a1196a340f39a54a406145f1880f7005a7281fb0f4da3cd4e4"
+        "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF": "1473354048d7b1a1196a340f39a54a406145f1880f7005a7281fb0f4da3cd4e4",
+        "nvidia/ASTER": "acea232d57d437c0d4d9935b17b4c8bb6714eb9d0a6118c61ae456bc7d1225ea"
       },
-      "lastAttempt": "2026-12-31T23:36:55.581Z",
-      "lastSuccess": "2026-12-31T23:36:55.581Z",
+      "lastAttempt": "2027-01-01T06:54:04.602Z",
+      "lastSuccess": "2027-01-01T06:54:04.602Z",
       "error": null
     },
     "huggingface:openai": {
@@ -13707,8 +13717,8 @@
         "openai/clip-vit-base-patch32": "95bad2bc71104857d541265fe25126289402b9959c745686224d3f75038e06ba",
         "openai/clip-vit-base-patch16": "ff56f0e0bf4408595e0fb6f59be697315ca766ae09757d19e5e9b59edb3ace97"
       },
-      "lastAttempt": "2026-12-31T23:36:55.639Z",
-      "lastSuccess": "2026-12-31T23:36:55.639Z",
+      "lastAttempt": "2027-01-01T06:54:04.713Z",
+      "lastSuccess": "2027-01-01T06:54:04.713Z",
       "error": null
     },
     "huggingface:allenai": {
@@ -13844,8 +13854,8 @@
         "allenai/SamudrACE2-CM4": "6cee0cf81079a9c8a723d50d3447e01b69c0f198dc654188a3aef0a492b87d0e",
         "allenai/Olmo-Research-Preview-72B-A4B-Base": "3569c59cbf8d74a46b9e6075d467fe08430669fb30579edc4c25c7b7b5eaf61b"
       },
-      "lastAttempt": "2026-12-31T23:36:55.695Z",
-      "lastSuccess": "2026-12-31T23:36:55.695Z",
+      "lastAttempt": "2027-01-01T06:54:04.808Z",
+      "lastSuccess": "2027-01-01T06:54:04.808Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
@@ -13875,8 +13885,8 @@
         "MiniMaxAI/MiniMax-VL-01": "3ab1204ee974808df282a8899aac834a98e62ea8f58c4aefeffb5138de00c2b2",
         "MiniMaxAI/MiniMax-Text-01": "cc43306d91ca2746360ce99ceed49828e8bd57c2d8b939cb7c7928da91c2e014"
       },
-      "lastAttempt": "2026-12-31T23:36:55.753Z",
-      "lastSuccess": "2026-12-31T23:36:55.753Z",
+      "lastAttempt": "2027-01-01T06:54:04.905Z",
+      "lastSuccess": "2027-01-01T06:54:04.905Z",
       "error": null
     },
     "huggingface:moonshotai": {
@@ -13902,8 +13912,8 @@
         "moonshotai/Moonlight-16B-A3B-Instruct": "e28889073bcc17d3cc5ed7ea70ca8a204acba70441f4315738f0cfa1c613d9b2",
         "moonshotai/Moonlight-16B-A3B": "30893c2b3de2873c2e035e641ff1f5bcfd958fc6d975ef5a8178b2704eb0afae"
       },
-      "lastAttempt": "2026-12-31T23:36:55.795Z",
-      "lastSuccess": "2026-12-31T23:36:55.795Z",
+      "lastAttempt": "2027-01-01T06:54:04.988Z",
+      "lastSuccess": "2027-01-01T06:54:04.988Z",
       "error": null
     },
     "huggingface:zai-org": {
@@ -14012,8 +14022,8 @@
         "zai-org/GLM-5.4": "4a88d48c71712cd3dfa69d05141ca9340c268d2c665d1b137c58859f7713f1d6",
         "zai-org/GLM-5.4-FP8": "64ee6073b3a95e0a8b9e4c615984085c4443045211f1395ce557688350afe799"
       },
-      "lastAttempt": "2026-12-31T23:36:55.838Z",
-      "lastSuccess": "2026-12-31T23:36:55.838Z",
+      "lastAttempt": "2027-01-01T06:54:05.077Z",
+      "lastSuccess": "2027-01-01T06:54:05.077Z",
       "error": null
     },
     "huggingface:tencent": {
@@ -14161,12 +14171,152 @@
         "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": "19c5d9cd28154b62621783673e9fd6b3a54e318d9bb1aa9e647b6a4872e9fcf6",
         "tencent/Joi-C1-Avatar": "5c525e94727f6937f5d7b31c3fbdc9a9b1186b30a20480deb539f4c79a8ca740"
       },
-      "lastAttempt": "2026-12-31T23:36:55.891Z",
-      "lastSuccess": "2026-12-31T23:36:55.891Z",
+      "lastAttempt": "2027-01-01T06:54:05.177Z",
+      "lastSuccess": "2027-01-01T06:54:05.177Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "nvidia/ASTER",
+      "name": "ASTER",
+      "modelId": "nvidia/ASTER",
+      "provider": "nvidia",
+      "url": "https://huggingface.co/nvidia/ASTER",
+      "publishedAt": "2026-12-02T18:48:00.000Z",
+      "category": "huggingface",
+      "openWeights": false,
+      "source": "huggingface:nvidia",
+      "observedAt": "2027-01-01T06:54:04.602Z",
+      "kind": "new",
+      "eventId": "huggingface:nvidia:nvidia/ASTER:acea232d57d437c0d4d9935b17b4c8bb6714eb9d0a6118c61ae456bc7d1225ea"
+    },
+    {
+      "id": "nebius/moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "modelId": "moonshotai/Kimi-K3.2-Flash",
+      "provider": "Nebius Token Factory",
+      "url": "https://models.dev/?search=moonshotai%2FKimi-K3.2-Flash",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:nebius/moonshotai/Kimi-K3.2-Flash:a34c748fb1677ff4d9ccd576cddc17e6df99ee7e38f3273efd7f08ed5527a1ea"
+    },
+    {
+      "id": "llmgateway-providers/fireworks/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash (Fireworks AI)",
+      "modelId": "fireworks/kimi-k3.2-flash",
+      "provider": "LLM Gateway",
+      "url": "https://models.dev/?search=fireworks%2Fkimi-k3.2-flash",
+      "publishedAt": "2026-12-22",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:llmgateway-providers/fireworks/kimi-k3.2-flash:31dabb93bfb0b0c692f4944ebba389c71fdae084c0bdab13950053b4648cb6ad"
+    },
+    {
+      "id": "coralbricks/qwen4-35b-a3b-abliterated-fast",
+      "name": "Qwen4 35B-A3B Abliterated Fast",
+      "modelId": "qwen4-35b-a3b-abliterated-fast",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=qwen4-35b-a3b-abliterated-fast",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/qwen4-35b-a3b-abliterated-fast:ffe78f262cfd44f06e645f0b75c8bb450045836398c262a8f403c4f3750691a5"
+    },
+    {
+      "id": "coralbricks/qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B-A3B Abliterated",
+      "modelId": "qwen4-35b-a3b-abliterated",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=qwen4-35b-a3b-abliterated",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/qwen4-35b-a3b-abliterated:28ddeed2042faacab6ed04757ceb9648ab2c20371c8b94de1e518c0c59557094"
+    },
+    {
+      "id": "coralbricks/qwen4-35b-a3b-fast",
+      "name": "Qwen4 35B-A3B Fast",
+      "modelId": "qwen4-35b-a3b-fast",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=qwen4-35b-a3b-fast",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/qwen4-35b-a3b-fast:2293b9e8d726e81f542f2b5194e871c154050ddedc0b1ed06e971460958654a5"
+    },
+    {
+      "id": "coralbricks/glm-5.4-abliterated-value",
+      "name": "GLM-5.4 Abliterated Value",
+      "modelId": "glm-5.4-abliterated-value",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=glm-5.4-abliterated-value",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/glm-5.4-abliterated-value:cd3837057c91949f70725e86eb47858c8bf946fae55556053102dfda31d119bd"
+    },
+    {
+      "id": "coralbricks/glm-5.4-value",
+      "name": "GLM-5.4 Value",
+      "modelId": "glm-5.4-value",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=glm-5.4-value",
+      "publishedAt": "2026-11-23",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/glm-5.4-value:59478ea9e18427edc326897d0ac5a985405e33a8a52485a88187950d33e9515e"
+    },
+    {
+      "id": "coralbricks/qwen4-35b-a3b-abliterated-value",
+      "name": "Qwen4 35B-A3B Abliterated Value",
+      "modelId": "qwen4-35b-a3b-abliterated-value",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=qwen4-35b-a3b-abliterated-value",
+      "publishedAt": "2026-12-04",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/qwen4-35b-a3b-abliterated-value:55ea04a354759fa95c35f0732743ff45f043f49304adddca85d1a3106f380229"
+    },
+    {
+      "id": "coralbricks/deepseek-v4.1-flash-abliterated-fast",
+      "name": "DeepSeek V4.1 Flash Abliterated Fast",
+      "modelId": "deepseek-v4.1-flash-abliterated-fast",
+      "provider": "CoralBricks",
+      "url": "https://models.dev/?search=deepseek-v4.1-flash-abliterated-fast",
+      "publishedAt": "2026-09-10",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-01T06:54:03.404Z",
+      "kind": "new",
+      "eventId": "models.dev:coralbricks/deepseek-v4.1-flash-abliterated-fast:8c98c739352dedb200b9fcde422e71e6d0154b9ac7902255a7ac519ab72ad8a1"
+    },
     {
       "id": "sandbase/deepseek/deepseek-v4.1-flash-1214:free",
       "name": "DeepSeek V4.1 Flash 1214 (free)",
@@ -28026,146 +28176,6 @@
       "observedAt": "2026-12-19T21:17:34.803Z",
       "kind": "new",
       "eventId": "models.dev:infer/infer/grok-4.6:low-cost:3278c0c803861be13f1a01e090619a813e39b4cc5b380b5fe1875603526eb27e"
-    },
-    {
-      "id": "infer/infer/gpt-6.2-sol:low-cost",
-      "name": "GPT-6.2 Sol (Low cost)",
-      "modelId": "infer/gpt-6.2-sol:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-6.2-sol%3Alow-cost",
-      "publishedAt": "2026-11-17",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-6.2-sol:low-cost:3cfc04627d7072ea0cac6260c7ed4a8e566dda05775567e0552cb6b09e57c145"
-    },
-    {
-      "id": "infer/infer/gpt-5.6-sol:low-cost",
-      "name": "GPT-5.6 Sol (Low cost)",
-      "modelId": "infer/gpt-5.6-sol:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-5.6-sol%3Alow-cost",
-      "publishedAt": "2026-07-09",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-5.6-sol:low-cost:9f4b53e59104a20dc0f9874b6266c84b2ddf46d67f97bb77837ee771e120ff21"
-    },
-    {
-      "id": "infer/infer/gpt-6-sol:low-cost",
-      "name": "GPT-6 Sol (Low cost)",
-      "modelId": "infer/gpt-6-sol:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-6-sol%3Alow-cost",
-      "publishedAt": "2026-09-22",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-6-sol:low-cost:5359d63a8f7b5e1e2946a34741b2c0e3ca928d4897bd6c5770f10de92b88abfe"
-    },
-    {
-      "id": "infer/infer/gpt-6.3-astra:low-cost",
-      "name": "GPT-6.3 Astra (Low cost)",
-      "modelId": "infer/gpt-6.3-astra:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-6.3-astra%3Alow-cost",
-      "publishedAt": "2026-12-11",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-6.3-astra:low-cost:f2ffad558695780a63cebdd4f464f6e73449822030c99759129b5f76b53a5c5f"
-    },
-    {
-      "id": "infer/infer/gemini-4-carbon:low-cost",
-      "name": "Gemini 4 Carbon (Low cost)",
-      "modelId": "infer/gemini-4-carbon:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgemini-4-carbon%3Alow-cost",
-      "publishedAt": "2026-11-10",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gemini-4-carbon:low-cost:b969fb874e9d4288c5bd11cfac3a2e0c017f071a75841393a5745aecd9be63af"
-    },
-    {
-      "id": "infer/infer/gpt-5.6-terra:low-cost",
-      "name": "GPT-5.6 Terra (Low cost)",
-      "modelId": "infer/gpt-5.6-terra:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-5.6-terra%3Alow-cost",
-      "publishedAt": "2026-07-09",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-5.6-terra:low-cost:83ce44f1407999d4c3ecff664aced84530bcf0d1114906c16fdbe960b07bf429"
-    },
-    {
-      "id": "infer/infer/claude-fable-5-2:low-cost",
-      "name": "Claude Fable 5.2 (Low cost)",
-      "modelId": "infer/claude-fable-5-2:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fclaude-fable-5-2%3Alow-cost",
-      "publishedAt": "2026-11-09",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/claude-fable-5-2:low-cost:fd0de4931d9d4c471febab46ec70f0e26778c0c798d6f515b71c79b33c8a6f09"
-    },
-    {
-      "id": "infer/infer/gemini-4-hydrogen:low-cost",
-      "name": "Gemini 4 Hydrogen (Low cost)",
-      "modelId": "infer/gemini-4-hydrogen:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgemini-4-hydrogen%3Alow-cost",
-      "publishedAt": "2026-11-12",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gemini-4-hydrogen:low-cost:abdc22dbcc45a56af2d9e663efb5aadfb06add443961734dc881aabb504cb02f"
-    },
-    {
-      "id": "infer/infer/gpt-6.1-terra:low-cost",
-      "name": "GPT-6.1 Terra (Low cost)",
-      "modelId": "infer/gpt-6.1-terra:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fgpt-6.1-terra%3Alow-cost",
-      "publishedAt": "2026-10-26",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/gpt-6.1-terra:low-cost:ffa5c1970f81518e25193ff0c9b2f1df38411ac56f3e391ec51c07703d4de006"
-    },
-    {
-      "id": "infer/infer/claude-fable-5:low-cost",
-      "name": "Claude Fable 5 (Low cost)",
-      "modelId": "infer/claude-fable-5:low-cost",
-      "provider": "Infer by Flow7",
-      "url": "https://models.dev/?search=infer%2Fclaude-fable-5%3Alow-cost",
-      "publishedAt": "2026-06-09",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-19T21:17:34.803Z",
-      "kind": "new",
-      "eventId": "models.dev:infer/infer/claude-fable-5:low-cost:14134726c00170bb0c4558cd8488f2cdd3e757068d9eabf1be76c2b9028d158e"
     }
   ]
 }
