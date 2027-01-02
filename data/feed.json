@@ -1,78 +1,176 @@
 {
-  "generatedAt": "2027-01-01T23:37:12.627Z",
+  "generatedAt": "2027-01-02T06:13:56.293Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2027-01-01T23:37:11.433Z",
-      "lastSuccess": "2027-01-01T23:37:11.433Z",
+      "lastAttempt": "2027-01-02T06:13:55.419Z",
+      "lastSuccess": "2027-01-02T06:13:55.419Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2027-01-01T23:37:11.977Z",
-      "lastSuccess": "2027-01-01T23:37:11.977Z",
+      "lastAttempt": "2027-01-02T06:13:55.807Z",
+      "lastSuccess": "2027-01-02T06:13:55.807Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2027-01-01T23:37:12.049Z",
-      "lastSuccess": "2027-01-01T23:37:12.049Z",
+      "lastAttempt": "2027-01-02T06:13:55.922Z",
+      "lastSuccess": "2027-01-02T06:13:55.922Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2027-01-01T23:37:12.114Z",
-      "lastSuccess": "2027-01-01T23:37:12.114Z",
+      "lastAttempt": "2027-01-02T06:13:55.959Z",
+      "lastSuccess": "2027-01-02T06:13:55.959Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2027-01-01T23:37:12.162Z",
-      "lastSuccess": "2027-01-01T23:37:12.162Z",
+      "lastAttempt": "2027-01-02T06:13:55.987Z",
+      "lastSuccess": "2027-01-02T06:13:55.987Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2027-01-01T23:37:12.211Z",
-      "lastSuccess": "2027-01-01T23:37:12.211Z",
+      "lastAttempt": "2027-01-02T06:13:56.016Z",
+      "lastSuccess": "2027-01-02T06:13:56.016Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2027-01-01T23:37:12.258Z",
-      "lastSuccess": "2027-01-01T23:37:12.258Z",
+      "lastAttempt": "2027-01-02T06:13:56.049Z",
+      "lastSuccess": "2027-01-02T06:13:56.049Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2027-01-01T23:37:12.308Z",
-      "lastSuccess": "2027-01-01T23:37:12.308Z",
+      "lastAttempt": "2027-01-02T06:13:56.080Z",
+      "lastSuccess": "2027-01-02T06:13:56.080Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2027-01-01T23:37:12.360Z",
-      "lastSuccess": "2027-01-01T23:37:12.360Z",
+      "lastAttempt": "2027-01-02T06:13:56.112Z",
+      "lastSuccess": "2027-01-02T06:13:56.112Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2027-01-01T23:37:12.403Z",
-      "lastSuccess": "2027-01-01T23:37:12.403Z",
+      "lastAttempt": "2027-01-02T06:13:56.140Z",
+      "lastSuccess": "2027-01-02T06:13:56.140Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2027-01-01T23:37:12.451Z",
-      "lastSuccess": "2027-01-01T23:37:12.451Z",
+      "lastAttempt": "2027-01-02T06:13:56.173Z",
+      "lastSuccess": "2027-01-02T06:13:56.173Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2027-01-01T23:37:12.492Z",
-      "lastSuccess": "2027-01-01T23:37:12.492Z",
+      "lastAttempt": "2027-01-02T06:13:56.211Z",
+      "lastSuccess": "2027-01-02T06:13:56.211Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2027-01-01T23:37:12.530Z",
-      "lastSuccess": "2027-01-01T23:37:12.530Z",
+      "lastAttempt": "2027-01-02T06:13:56.232Z",
+      "lastSuccess": "2027-01-02T06:13:56.232Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2027-01-01T23:37:12.578Z",
-      "lastSuccess": "2027-01-01T23:37:12.578Z",
+      "lastAttempt": "2027-01-02T06:13:56.262Z",
+      "lastSuccess": "2027-01-02T06:13:56.262Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "nvidia/gr00t2-robodojo",
+      "name": "gr00t2-robodojo",
+      "modelId": "nvidia/gr00t2-robodojo",
+      "provider": "nvidia",
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "publishedAt": "2027-01-02T04:00:19.000Z",
+      "category": "huggingface",
+      "openWeights": false,
+      "source": "huggingface:nvidia",
+      "observedAt": "2027-01-02T06:13:56.080Z",
+      "kind": "new",
+      "eventId": "huggingface:nvidia:nvidia/gr00t2-robodojo:3cb723b7274443e18150b64d2c4c42bcc04133d36c388aed4b92b19c94cf4179"
+    },
+    {
+      "id": "vercel/river/river-1-base",
+      "name": "River-1-Base",
+      "modelId": "river/river-1-base",
+      "provider": "Vercel AI Gateway",
+      "url": "https://models.dev/?search=river%2Friver-1-base",
+      "publishedAt": "2026-12-31",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:vercel/river/river-1-base:11e9a98358b1124f19975491935bba7924237f615532cd0c69d200da64ca7466"
+    },
+    {
+      "id": "nano-gpt/synth-2.6-flash-r",
+      "name": "Synth 2.6 Flash R",
+      "modelId": "synth-2.6-flash-r",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=synth-2.6-flash-r",
+      "publishedAt": "2027-01-01",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/synth-2.6-flash-r:bf851cd54a3730e644b87456e385cb6c0bdd82c09cea1e0466b6b1abc45e8fe7"
+    },
+    {
+      "id": "nano-gpt/ibm-granite/granite-4.0-h-micro",
+      "name": "Granite 4.0 H Micro",
+      "modelId": "ibm-granite/granite-4.0-h-micro",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=ibm-granite%2Fgranite-4.0-h-micro",
+      "publishedAt": "2027-01-01",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/ibm-granite/granite-4.0-h-micro:17784ddb33b48fe00109ddfec208004ef530f850d564f79ad7831876373a3076"
+    },
+    {
+      "id": "nano-gpt/river/river-1-base",
+      "name": "River-1-Base",
+      "modelId": "river/river-1-base",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=river%2Friver-1-base",
+      "publishedAt": "2027-01-01",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/river/river-1-base:e6a956d541868b06038bd4908fec6510aa1d892ffa1345d5f33ebb76c9069716"
+    },
+    {
+      "id": "nano-gpt/daily-co/phonellm-mini-alpha-2",
+      "name": "PhoneLLM Mini Alpha 2",
+      "modelId": "daily-co/phonellm-mini-alpha-2",
+      "provider": "NanoGPT",
+      "url": "https://models.dev/?search=daily-co%2Fphonellm-mini-alpha-2",
+      "publishedAt": "2027-01-01",
+      "category": "catalog",
+      "openWeights": true,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:nano-gpt/daily-co/phonellm-mini-alpha-2:2360bfe5828c0eea127b083b71972bed5b5a1753630e913c5c128f19dfca40ef"
+    },
+    {
+      "id": "abacus/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "modelId": "muse-ember-1.1",
+      "provider": "Abacus",
+      "url": "https://models.dev/?search=muse-ember-1.1",
+      "publishedAt": "2026-12-08",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T06:13:55.419Z",
+      "kind": "new",
+      "eventId": "models.dev:abacus/muse-ember-1.1:03d4451ec38d3951538d2f4be0b6d26f91ac16435835dd4b8d57e839cf1bbd28"
+    },
     {
       "id": "kunavo/gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
@@ -13974,104 +14072,6 @@
       "observedAt": "2026-12-20T23:34:11.687Z",
       "kind": "new",
       "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4.1-flash:6ad11b9e3b74bc986fef83f1e5b6c4382b9c0e670427764c480a3905567adcaf"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-r1-0528",
-      "name": "R1 0528",
-      "modelId": "deepseek/deepseek-r1-0528",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-r1-0528",
-      "publishedAt": "2025-05-28",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-r1-0528:9d2d73e3ace0ef91f4c2d11b951a088aab389a69e6e762523db005a0d2d3cc61"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-v4-flash",
-      "name": "DeepSeek V4 Flash 0423",
-      "modelId": "deepseek/deepseek-v4-flash",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v4-flash",
-      "publishedAt": "2026-04-24",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4-flash:0e933710a22ecbd20848f670fbbe2f16b0f4e0e8a75a05e6c80a22c4d3180a8f"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek V4 Flash 0731",
-      "modelId": "deepseek/deepseek-v4-flash-0731",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v4-flash-0731",
-      "publishedAt": "2026-07-31",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4-flash-0731:8dc39834b357fc68583d4787553d1c2a73f64610f9c1156645b08d30a33c034c"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "modelId": "deepseek/deepseek-v4.1-flash-1017",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v4.1-flash-1017",
-      "publishedAt": "2026-10-17",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4.1-flash-1017:0fcfd0118b0d51adf737ae8eeedcb27f2062fde1c267498fd257fc08d36cb885"
-    },
-    {
-      "id": "trustedtokens/auto",
-      "name": "auto",
-      "modelId": "auto",
-      "provider": "TrustedTokens",
-      "url": "https://models.dev/?search=auto",
-      "publishedAt": "2026-12-17",
-      "category": "catalog",
-      "openWeights": false,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T20:04:50.402Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedtokens/auto:de1b2c01e5b89d013ebf0f87282e40b236ffb4b5135c47bf3a96235f080dc61e"
-    },
-    {
-      "id": "trustedtokens/thinkingmachines/Inkling-2-Mini",
-      "name": "Inkling 2 Mini",
-      "modelId": "thinkingmachines/Inkling-2-Mini",
-      "provider": "TrustedTokens",
-      "url": "https://models.dev/?search=thinkingmachines%2FInkling-2-Mini",
-      "publishedAt": "2026-11-20",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T20:04:50.402Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedtokens/thinkingmachines/Inkling-2-Mini:42edbea70332bc29f0a7d53a7ec1a4f93617831f6d3a4e6d865de2527928407e"
-    },
-    {
-      "id": "trustedtokens/tngtech/DeepSeek-TNG-R1T2-Chimera",
-      "name": "DeepSeek R1T2 Chimera",
-      "modelId": "tngtech/DeepSeek-TNG-R1T2-Chimera",
-      "provider": "TrustedTokens",
-      "url": "https://models.dev/?search=tngtech%2FDeepSeek-TNG-R1T2-Chimera",
-      "publishedAt": "2025-07-02",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T20:04:50.402Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedtokens/tngtech/DeepSeek-TNG-R1T2-Chimera:038414efaef23016f4ef32682a580ef036359e58d1473a3b16c94d0213c59976"
     }
   ]
 }
