@@ -1,78 +1,106 @@
 {
-  "generatedAt": "2027-01-02T06:13:56.293Z",
+  "generatedAt": "2027-01-02T13:47:31.659Z",
   "sources": {
     "models.dev": {
-      "lastAttempt": "2027-01-02T06:13:55.419Z",
-      "lastSuccess": "2027-01-02T06:13:55.419Z",
+      "lastAttempt": "2027-01-02T13:47:30.720Z",
+      "lastSuccess": "2027-01-02T13:47:30.720Z",
       "error": null
     },
     "huggingface:deepseek-ai": {
-      "lastAttempt": "2027-01-02T06:13:55.807Z",
-      "lastSuccess": "2027-01-02T06:13:55.807Z",
+      "lastAttempt": "2027-01-02T13:47:31.299Z",
+      "lastSuccess": "2027-01-02T13:47:31.299Z",
       "error": null
     },
     "huggingface:Qwen": {
-      "lastAttempt": "2027-01-02T06:13:55.922Z",
-      "lastSuccess": "2027-01-02T06:13:55.922Z",
+      "lastAttempt": "2027-01-02T13:47:31.343Z",
+      "lastSuccess": "2027-01-02T13:47:31.343Z",
       "error": null
     },
     "huggingface:meta-llama": {
-      "lastAttempt": "2027-01-02T06:13:55.959Z",
-      "lastSuccess": "2027-01-02T06:13:55.959Z",
+      "lastAttempt": "2027-01-02T13:47:31.378Z",
+      "lastSuccess": "2027-01-02T13:47:31.378Z",
       "error": null
     },
     "huggingface:mistralai": {
-      "lastAttempt": "2027-01-02T06:13:55.987Z",
-      "lastSuccess": "2027-01-02T06:13:55.987Z",
+      "lastAttempt": "2027-01-02T13:47:31.405Z",
+      "lastSuccess": "2027-01-02T13:47:31.405Z",
       "error": null
     },
     "huggingface:google": {
-      "lastAttempt": "2027-01-02T06:13:56.016Z",
-      "lastSuccess": "2027-01-02T06:13:56.016Z",
+      "lastAttempt": "2027-01-02T13:47:31.431Z",
+      "lastSuccess": "2027-01-02T13:47:31.431Z",
       "error": null
     },
     "huggingface:microsoft": {
-      "lastAttempt": "2027-01-02T06:13:56.049Z",
-      "lastSuccess": "2027-01-02T06:13:56.049Z",
+      "lastAttempt": "2027-01-02T13:47:31.459Z",
+      "lastSuccess": "2027-01-02T13:47:31.459Z",
       "error": null
     },
     "huggingface:nvidia": {
-      "lastAttempt": "2027-01-02T06:13:56.080Z",
-      "lastSuccess": "2027-01-02T06:13:56.080Z",
+      "lastAttempt": "2027-01-02T13:47:31.488Z",
+      "lastSuccess": "2027-01-02T13:47:31.488Z",
       "error": null
     },
     "huggingface:openai": {
-      "lastAttempt": "2027-01-02T06:13:56.112Z",
-      "lastSuccess": "2027-01-02T06:13:56.112Z",
+      "lastAttempt": "2027-01-02T13:47:31.518Z",
+      "lastSuccess": "2027-01-02T13:47:31.518Z",
       "error": null
     },
     "huggingface:allenai": {
-      "lastAttempt": "2027-01-02T06:13:56.140Z",
-      "lastSuccess": "2027-01-02T06:13:56.140Z",
+      "lastAttempt": "2027-01-02T13:47:31.537Z",
+      "lastSuccess": "2027-01-02T13:47:31.537Z",
       "error": null
     },
     "huggingface:MiniMaxAI": {
-      "lastAttempt": "2027-01-02T06:13:56.173Z",
-      "lastSuccess": "2027-01-02T06:13:56.173Z",
+      "lastAttempt": "2027-01-02T13:47:31.565Z",
+      "lastSuccess": "2027-01-02T13:47:31.565Z",
       "error": null
     },
     "huggingface:moonshotai": {
-      "lastAttempt": "2027-01-02T06:13:56.211Z",
-      "lastSuccess": "2027-01-02T06:13:56.211Z",
+      "lastAttempt": "2027-01-02T13:47:31.583Z",
+      "lastSuccess": "2027-01-02T13:47:31.583Z",
       "error": null
     },
     "huggingface:zai-org": {
-      "lastAttempt": "2027-01-02T06:13:56.232Z",
-      "lastSuccess": "2027-01-02T06:13:56.232Z",
+      "lastAttempt": "2027-01-02T13:47:31.601Z",
+      "lastSuccess": "2027-01-02T13:47:31.601Z",
       "error": null
     },
     "huggingface:tencent": {
-      "lastAttempt": "2027-01-02T06:13:56.262Z",
-      "lastSuccess": "2027-01-02T06:13:56.262Z",
+      "lastAttempt": "2027-01-02T13:47:31.629Z",
+      "lastSuccess": "2027-01-02T13:47:31.629Z",
       "error": null
     }
   },
   "events": [
+    {
+      "id": "kilo/upstage/solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "modelId": "upstage/solar-mini4",
+      "provider": "Kilo Gateway",
+      "url": "https://models.dev/?search=upstage%2Fsolar-mini4",
+      "publishedAt": "2026-09-23",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T13:47:30.720Z",
+      "kind": "updated",
+      "eventId": "models.dev:kilo/upstage/solar-mini4:2625e5041fd8e74e0115e4db80d72ef5ad98868f0e78a471de459b6ee2dbe9b4"
+    },
+    {
+      "id": "openrouter/upstage/solar-mini4",
+      "name": "Solar Mini 4",
+      "modelId": "upstage/solar-mini4",
+      "provider": "OpenRouter",
+      "url": "https://models.dev/?search=upstage%2Fsolar-mini4",
+      "publishedAt": "2026-09-23",
+      "category": "catalog",
+      "openWeights": false,
+      "source": "models.dev",
+      "observedAt": "2027-01-02T13:47:30.720Z",
+      "kind": "updated",
+      "eventId": "models.dev:openrouter/upstage/solar-mini4:83211aca63446e37e579373027ddbf3224ac66883689837f669f16eec9bae173"
+    },
     {
       "id": "nvidia/gr00t2-robodojo",
       "name": "gr00t2-robodojo",
@@ -14044,34 +14072,6 @@
       "observedAt": "2026-12-20T23:34:11.687Z",
       "kind": "new",
       "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4-pro-0423:dbcf30b032180d2ac87dc83d23d57d60812c30319caf40a35b1dbecc4f253723"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-v3.1",
-      "name": "DeepSeek-V3.1",
-      "modelId": "deepseek/deepseek-v3.1",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v3.1",
-      "publishedAt": "2025-08-21",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-v3.1:f807a49e337a5baa7a977ee49b6878151e3e2c5d3d24a62d0ccf5b3192709dba"
-    },
-    {
-      "id": "trustedrouter/deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash",
-      "modelId": "deepseek/deepseek-v4.1-flash",
-      "provider": "TrustedRouter",
-      "url": "https://models.dev/?search=deepseek%2Fdeepseek-v4.1-flash",
-      "publishedAt": "2026-09-10",
-      "category": "catalog",
-      "openWeights": true,
-      "source": "models.dev",
-      "observedAt": "2026-12-20T23:34:11.687Z",
-      "kind": "new",
-      "eventId": "models.dev:trustedrouter/deepseek/deepseek-v4.1-flash:6ad11b9e3b74bc986fef83f1e5b6c4382b9c0e670427764c480a3905567adcaf"
     }
   ]
 }
